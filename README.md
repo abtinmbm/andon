@@ -18,7 +18,7 @@
 | **Detects faulty sound** | **92.13 ± 0.16 %** AUC over six machine types, against 79.70 ± 0.39 % for the DCASE 2020 autoencoder baseline |
 | **Runs as a live andon light** | catches 65.57 ± 1.02 % of faults, turns red 10.57 ± 0.24 s after a fault starts, 5.53 ± 1.79 false alarms per hour |
 | **Fits a microcontroller** | 98.7 KB as an int8 model, AUC change −0.04 ± 0.02 points; measured on the Pico 2, 10.82 ms of compute per 32 ms of audio, bit-exact with Python |
-| **Stops a real fan by itself** | on a Pico 2 with one fan (Stage 2, H7, measured once): stopped it in 10 of 10 trials with a card over the intake and 10 of 10 with tape on a blade, a fault no model was chosen on, 9.137 to 9.138 s from start to power cut (at matched volume the tape is much harder to see; below); but caught only 2 of 10 underspeed trials, and stopped normal running 2.00 times per hour ([board trials](results/h7_hardware.md)) |
+| **Stops a real fan by itself** | the Pico 2 cut power to the Sunon in **8/8 completed underspeed switches** in the [December 2 filmed run](#december-2-filmed-underspeed-run). The earlier formal run caught 2 of 10 planned underspeed trials. The formal H7 tests also recorded 10/10 stops with an intake card, 10/10 with blade tape (9.137 to 9.138 s from start to power cut), and 2.00 false stops per hour in normal running. [Formal board trials](results/h7_hardware.md) |
 | **Reproducible** | two commands re-download the data and checkpoints and re-score the headline [to four decimals](#reproduce-the-headline-number) |
 
 **Stage 1** builds and evaluates the detector on the public [DCASE 2020 Task 2](https://dcase.community/challenge2020/task-unsupervised-detection-of-anomalous-sounds) factory-sound benchmark and plays it back as a live andon light. **Stage 2** runs a per-fan acoustic model on a Raspberry Pi Pico 2 that cuts power to a real fan when it hears a fault. This demonstrates the lean-manufacturing idea of *jidoka*, stopping the line when something goes wrong. [Project plan](PLAN.md)
@@ -154,7 +154,13 @@ Tables: [real fans](results/level_check_fans.md), [benchmark](results/level_chec
 | Tape on one blade (unseen fault), fitted once, 10 restarts | 10 caught (no normal stretch before the trials, so no false-stop count); 9.138 s |
 | Underspeed (85 %), 10 planned trials | 2 caught, 1 false stop before the switch; 28.256 ± 27.511 s for the two caught |
 
-The card and tape times include the 5 s hold-off and the kick-start, and every stop came on the third window over the limit, the light's fastest red. Underspeed is the miss: offline the model ranks every recorded underspeed clip above every normal one, but live most underspeed windows scored below even the warning limit. It was measured on the fan H6 stopped slowest (11.661 s). In H6 the two ANVISION fans stopped 3.471 s and 3.461 s after the same switch, but that is one trial each, so there is no reliability figure for them ([board trials](results/h7_hardware.md), [DECISIONS](DECISIONS.md)).
+The card and tape times include the 5 s hold-off and the kick-start, and every stop came on the third window over the limit, the light's fastest red. Offline, the model ranks every recorded underspeed clip above every normal one. In the original H7 series, most underspeed windows scored below even the warning limit. It was measured on the fan H6 stopped slowest (11.661 s). In H6 the two ANVISION fans stopped 3.471 s and 3.461 s after the same switch, with one trial per fan. [Formal board trials](results/h7_hardware.md) · [Experiment decisions](DECISIONS.md)
+
+### December 2 filmed underspeed run
+
+**The Pico 2 cut power to the Sunon after all eight completed switches from 100% to 85% duty (8/8).** The board tripped at full speed while the run was being ended during trial nine, before any ninth underspeed switch. Trial ten never started.
+
+The earlier formal H7 series caught **2/10 planned trials**, with seven timeouts after the switch and one stop before the switch. Most of that session's calibration was unattended. Ambient noise could have affected the calibration, and the cause of the difference remains open. [Formal board trials](results/h7_hardware.md)
 
 **A fault no model was chosen on (H7).** Imbalance was retired in H2 and never used for any choice; the only earlier score of a tape fault was the s1 pilot, which used a smaller piece; it led to adding the control takes, but no model or setting was chosen on it. A 5 × 7 mm piece of tape on one blade of `id_00`, then a control take after the tape came off and the fan was lifted and put back, recorded in a separate session (`d4`) and scored once (seeds 0-2). As recorded, the mixture scores 100.00 ± 0.00 AUC, and catches 100.00 ± 0.00 % of the tape's 2 s windows at 1 % false alarms (0.62 ± 0.00 % reached). At the control take's volume, it still separates every 10 s clip (100.00 ± 0.00 AUC), but catches only 1.23 ± 0.00 % of windows, because a few normal windows score higher than nearly all tape windows ([table](results/h7_unseen.md)).
 
@@ -162,7 +168,7 @@ The model was picked on the development sessions by a rule written into the conf
 
 ### Hardware dashboard replays
 
-These shortened replays show the board's own scores, warning and stop limits, and light during separate underspeed demonstrations. The measured H7 results are in the table above. [Hardware footage](https://abtinmbm.github.io/projects/andon/)
+These shortened replays show the board's own scores, warning and stop limits, and light during two single-switch demonstrations. [Hardware footage](https://abtinmbm.github.io/projects/andon/)
 
 ![Sunon id_00 dashboard replay showing the score after the underspeed switch and the red stop light](docs/andon_dashboard_sunon.gif)
 
@@ -180,13 +186,13 @@ The numbers above are only worth something if the test was fair, so the project 
 - **Choose on dev, report on eval.** Every model and tuning choice was made on the development test set. The evaluation set (other machines of the same types, whose normal training clips the models learn from, as in DCASE 2020) was scored once per final model and reported as it came out. Every scoring command refuses the evaluation set unless the config is marked `final: true`.
 - **Three seeds, always.** Every trained model's figure is a mean ± sample std over seeds 0, 1, 2, never a single lucky run. The level meters have no randomness and the board trials are measured runs; both are labelled where they appear.
 - **Baseline first.** The DCASE 2020 autoencoder baseline was reproduced (73.80 ± 0.14 dev AUC, published 73.51) before anything was changed.
-- **Every number is traceable.** Each run is a YAML config in [configs/](configs/) and one row per machine type and seed in [results/results_log.csv](results/results_log.csv). The tables are generated from that log, and a test fails if the README quotes a figure no generated table holds. [DECISIONS.md](DECISIONS.md) records what was tried and why.
+- **Evaluation results are traceable.** Each logged run uses a YAML config and records one row per machine type and seed. The evaluation tables are generated from that log, and a test checks the README's reported figures against the results. The filmed underspeed count comes from the board's serial capture. [Configs](configs/) · [Results log](results/results_log.csv) · [Experiment decisions](DECISIONS.md)
 
 ## What didn't work
 
 - **The benchmark light misses faults and false-alarms.** In continuous replay it caught 65.57 ? 1.02 % of faults and raised 5.53 ? 1.79 false alarms per hour. ToyConveyor was the weakest held-out CNN result, at 80.38 ? 2.00 % AUC against 88.31 ? 0.38 % for the baseline.
 - **The benchmark CNN did not transfer to the real fans.** It reached 0.00 dev AUC on `id_02` obstruction and `id_00` underspeed. The fan detector uses a per-fan Gaussian mixture.
-- **Live stops vary with the fault.** The Sunon caught 2 of 10 planned underspeed trials and stopped normal running 2.00 times per hour in the soak. The offline recordings start at 85 % duty and omit the settling period. The live trials switched duty mid-run. [H7 board trials](results/h7_hardware.md)
+- **Live underspeed stops varied between runs.** The offline recordings start at 85 % duty after settling. The live trials switched duty mid-run. The normal-running soak recorded 2.00 false stops per hour. [Filmed run and formal comparison](#december-2-filmed-underspeed-run) · [Formal board trials](results/h7_hardware.md)
 - **The unseen tape fault was harder at matched volume.** Clip AUC stayed 100.00 ? 0.00, while detection fell to 1.23 ? 0.00 % of windows at the 1 % false-alarm target. [Unseen-fault results](results/h7_unseen.md)
 - **A remount can trigger false stops.** Moving the fan changes how it sounds. Recalibrate after remounting the fan. [Held-out fan results](results/h3_eval.md)
 - **Int8 inputs can clip on faults.** The input range is fitted on normal audio. In the real-fan development set, the underspeed clips accounted for all observed clipping, up to 0.31 ? 0.10 % of the CNN's inputs. [Experiment decisions](DECISIONS.md)
