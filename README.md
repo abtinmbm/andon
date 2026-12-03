@@ -9,6 +9,8 @@
 
 *Replay of one fan (machine `id_06`, development test clips, model seed 0, at 8x real time): about two minutes of normal running, then a fault. The yellow light partway through is a real warning that clears by itself without stopping the line. This machine was picked to show how the light works; typical rates are in the tables below.*
 
+[Watch the real fan demo](https://abtinmbm.github.io/projects/andon/): a card over the intake turns the light red and the board stops the fan.
+
 ## At a glance
 
 | | Result (evaluation set, scored once, mean ± std over 3 seeds) |
@@ -16,10 +18,10 @@
 | **Detects faulty sound** | **92.13 ± 0.16 %** AUC over six machine types, against 79.70 ± 0.39 % for the DCASE 2020 autoencoder baseline |
 | **Runs as a live andon light** | catches 65.57 ± 1.02 % of faults, turns red 10.57 ± 0.24 s after a fault starts, 5.53 ± 1.79 false alarms per hour |
 | **Fits a microcontroller** | 98.7 KB as an int8 model, AUC change −0.04 ± 0.02 points; measured on the Pico 2, 10.82 ms of compute per 32 ms of audio, bit-exact with Python |
-| **Stops a real fan by itself** | on a Pico 2 with one fan (Stage 2, H7, measured once): stopped it in 10 of 10 trials with a card over the intake and 10 of 10 with tape on a blade, a fault no model was chosen on, 9.137 to 9.138 s from start to power cut (at matched volume the tape is much harder to see; below); but caught only 2 of 10 switches to underspeed, and stopped normal running 2.00 times per hour ([board trials](results/h7_hardware.md)) |
+| **Stops a real fan by itself** | on a Pico 2 with one fan (Stage 2, H7, measured once): stopped it in 10 of 10 trials with a card over the intake and 10 of 10 with tape on a blade, a fault no model was chosen on, 9.137 to 9.138 s from start to power cut (at matched volume the tape is much harder to see; below); but caught only 2 of 10 underspeed trials, and stopped normal running 2.00 times per hour ([board trials](results/h7_hardware.md)) |
 | **Reproducible** | two commands re-download the data and checkpoints and re-score the headline [to four decimals](#reproduce-the-headline-number) |
 
-**Stage 1** (done) builds and evaluates the detector on the public [DCASE 2020 Task 2](https://dcase.community/challenge2020/task-unsupervised-detection-of-anomalous-sounds) factory-sound benchmark and plays it back as a live andon light. **Stage 2** (in progress) runs the same pipeline on a Raspberry Pi Pico 2 that cuts power to a real fan when it hears a fault, the lean-manufacturing idea of *jidoka*: stop the line the moment something is wrong. Full plan: [PLAN.md](PLAN.md).
+**Stage 1** builds and evaluates the detector on the public [DCASE 2020 Task 2](https://dcase.community/challenge2020/task-unsupervised-detection-of-anomalous-sounds) factory-sound benchmark and plays it back as a live andon light. **Stage 2** runs a per-fan acoustic model on a Raspberry Pi Pico 2 that cuts power to a real fan when it hears a fault. This demonstrates the lean-manufacturing idea of *jidoka*, stopping the line when something goes wrong. [Project plan](PLAN.md)
 
 ## How it works
 
@@ -150,13 +152,25 @@ Tables: [real fans](results/level_check_fans.md), [benchmark](results/level_chec
 | False stops in an hour of normal running | 2 in 1.000 h watched (2.00 per hour) |
 | Card over the intake, fitted with the fan off, 10 trials | 10 caught, 0 false stops; 9.137 s from `fan on` to the power cut |
 | Tape on one blade (unseen fault), fitted once, 10 restarts | 10 caught (no normal stretch before the trials, so no false-stop count); 9.138 s |
-| Switched to underspeed (85 %), 10 trials | 2 caught, 1 false stop; 28.256 ± 27.511 s for the two caught |
+| Underspeed (85 %), 10 planned trials | 2 caught, 1 false stop before the switch; 28.256 ± 27.511 s for the two caught |
 
 The card and tape times include the 5 s hold-off and the kick-start, and every stop came on the third window over the limit, the light's fastest red. Underspeed is the miss: offline the model ranks every recorded underspeed clip above every normal one, but live most underspeed windows scored below even the warning limit. It was measured on the fan H6 stopped slowest (11.661 s). In H6 the two ANVISION fans stopped 3.471 s and 3.461 s after the same switch, but that is one trial each, so there is no reliability figure for them ([board trials](results/h7_hardware.md), [DECISIONS](DECISIONS.md)).
 
 **A fault no model was chosen on (H7).** Imbalance was retired in H2 and never used for any choice; the only earlier score of a tape fault was the s1 pilot, which used a smaller piece; it led to adding the control takes, but no model or setting was chosen on it. A 5 × 7 mm piece of tape on one blade of `id_00`, then a control take after the tape came off and the fan was lifted and put back, recorded in a separate session (`d4`) and scored once (seeds 0-2). As recorded, the mixture scores 100.00 ± 0.00 AUC, and catches 100.00 ± 0.00 % of the tape's 2 s windows at 1 % false alarms (0.62 ± 0.00 % reached). At the control take's volume, it still separates every 10 s clip (100.00 ± 0.00 AUC), but catches only 1.23 ± 0.00 % of windows, because a few normal windows score higher than nearly all tape windows ([table](results/h7_unseen.md)).
 
 The model was picked on the development sessions by a rule written into the configs before any run: the lowest AUC over the six fan-and-fault cells decides, and a tie within one point goes to the model that is cheapest on the device. A Gaussian mixture on each window's average spectrum and a version corrected for the mount both scored 100.00 there; the plain mixture is cheaper. The Stage 1 CNN scored 0.00 on two cells and was dropped ([dev tables](results/h3_dev.md), [held-out tables](results/h3_eval.md), [DECISIONS](DECISIONS.md)).
+
+### Hardware dashboard replays
+
+These shortened replays show the board's own scores, warning and stop limits, and light during separate underspeed demonstrations. The measured H7 results are in the table above.
+
+![Sunon id_00 dashboard replay showing the score after the underspeed switch and the red stop light](docs/andon_dashboard_sunon.gif)
+
+*id_00 (Sunon) — the board detects underspeed and cuts the fan's power.*
+
+![ANVISION A id_01 dashboard replay showing the score after the underspeed switch and the red stop light](docs/andon_dashboard_anvision.gif)
+
+*id_01 (ANVISION A) — the board detects underspeed and cuts the fan's power.*
 
 ## How it's evaluated
 
@@ -182,7 +196,7 @@ The numbers above are only worth something if the test was fair, so the project 
 - **Two of the real-fan faults were dropped.** A loosened mount sounded the same as normal running. Tape on one blade (imbalance) wasn't repeatable: on the Sunon fan it raised 0-125 Hz by +8.0 dB in the pilot and +6.6 dB in the first full session, but by only +0.5 dB in the first session in the second room. A larger piece varied from +2.8 to +10.9 dB clip to clip within one take, and on another fan it came loose and buzzed. It was replaced by underspeed: the fan's drive switched on 85 % of the time (PWM duty), which software sets the same way every time ([dataset check](results/h2_dataset.md), [DECISIONS](DECISIONS.md)).
 - **Faults outside the normal range can clip the int8 input**, whose range is set from normal audio. On the DCASE evaluation set at most 0.003 % of input values clipped. On the real fans, at most 0.31 ± 0.00 % of the CNN's inputs fell outside it on dev, all for underspeed, the quieter fault.
 - **The Stage 1 CNN fails on the real fans.** With the three fans as its classes, it scored 0.00 dev AUC on `id_02` obstruction and on `id_00` underspeed. Its score measures how unlike the other fans a fan sounds, and those faults probably make the fan sound even less like the others, so the fault reads as more normal (an explanation from how the score is defined, not measured).
-- **Live underspeed detection on the Sunon.** On the board it caught 2 of 10 switches to 85 %, though offline every recorded underspeed clip outranks every normal one. The recorded change is not small: 4-8 kHz drops by 11.9 to 14.2 dB on that fan, more than on the other two. The recordings start the fan at 85 % and drop the settling clips, while live the fan is switched mid-run and judged at once against limits that moved between calibrations. Which of these matters has not been tested yet.
+- **Live underspeed detection on the Sunon.** The board caught 2 of 10 planned trials at 85 % duty, though offline every recorded underspeed clip outranks every normal one. The recorded change is not small: 4-8 kHz drops by 11.9 to 14.2 dB on that fan, more than on the other two. The recordings start the fan at 85 % and drop the settling clips, while live the fan is switched mid-run and judged at once against limits that moved between calibrations. Which of these matters has not been tested yet.
 - **False stops on the board:** 2.00 per hour of normal running on `id_00`, too many for a real line.
 - **At matched volume, the unseen tape fault is only caught per clip.** The clip AUC stays 100.00 ± 0.00, but at 1 % false alarms only 1.23 ± 0.00 % of 2 s windows are caught, because a few normal windows score very high (why is not tested).
 - **A remount looks like a fault.** Taking a fan off its mount and putting it back changes its sound enough for the models to tell it apart from the earlier running (dev AUC up to 100.00 ± 0.00 for the Gaussian mixture). Without recalibrating, the chosen model raised 57.68 ± 5.08 false reds per hour on dev after a remount, and the version corrected for the mount 286.21 ± 8.80. So the limits are recalibrated after every remount.
@@ -198,7 +212,7 @@ The numbers above are only worth something if the test was fair, so the project 
 | H4 Features in C | log-mel in C, matched against the Python test vectors in CI | done on the PC (CI) |
 | H5 Inference in C | the chosen model on the Pico 2, matched against Python, with measured time, RAM and flash | done: the real fans' Gaussian mixture in C (float32) matches Python on the board to 2.51e-06 relative, from real microphone audio, at 1.684 ms of compute per 32 ms frame ([bench](results/h5_gmm_bench_pico2.md)); the Stage 1 int8 CNN is bit-exact there too, at 10.82 ms ([bench](results/h5_bench_pico2.md)) |
 | H6 Jidoka | the full loop on the device: hear a fault, go red, stop the fan, wait for reset | done: switched to underspeed by a serial command, each fan was stopped by the board on its own scores, 11.661 s (id_00), 3.471 s (id_01) and 3.461 s (id_02) after the switch, one trial per fan, with no false stop in the minute of normal running before ([trials](results/h6_jidoka.md)) |
-| H7 Measure | an hour of normal running for false stops, 10 trials per fault type, a demo video | measured on `id_00`: 2.00 false stops per hour; card 10 of 10, tape (unseen) 10 of 10, underspeed 2 of 10 ([board trials](results/h7_hardware.md), [unseen fault](results/h7_unseen.md)); demo video to do |
+| H7 Measure | an hour of normal running for false stops, 10 trials per fault type, a hardware demo | done on `id_00`: 2.00 false stops per hour; card 10 of 10, tape (unseen) 10 of 10, underspeed 2 of 10 ([board trials](results/h7_hardware.md), [unseen fault](results/h7_unseen.md)); [hardware demo](https://abtinmbm.github.io/projects/andon/) |
 
 ## Reproduce the headline number
 
