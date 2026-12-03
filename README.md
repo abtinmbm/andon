@@ -158,7 +158,20 @@ The card and tape times include the 5 s hold-off and the kick-start, and every s
 
 ### December 2 filmed underspeed run
 
-**The Pico 2 cut power to the Sunon after all eight completed switches from 100% to 85% duty (8/8).** The board tripped at full speed while the run was being ended during trial nine, before any ninth underspeed switch. Trial ten never started.
+**The Pico 2 cut power to the Sunon after all eight completed switches from 100% to 85% duty (8/8).** The board's serial capture records when the `fan speed 85` command arrived (`t_rx_us`) and when the detector cut power (`t_pin_us`, with `pin=0`, `duty=0`, and `trip=score`). Both timestamps come from the Pico 2 clock.
+
+| Trial | 85% command received (µs) | Automatic power cut (µs) | Switch to power cut (ms) |
+| ---: | ---: | ---: | ---: |
+| 1 | 664273471 | 672037747 | 7,764 |
+| 2 | 713547918 | 718240993 | 4,693 |
+| 3 | 758852770 | 766635747 | 7,783 |
+| 4 | 806616554 | 810308154 | 3,692 |
+| 5 | 849659750 | 853340427 | 3,681 |
+| 6 | 892227022 | 898965467 | 6,738 |
+| 7 | 938341605 | 943041836 | 4,700 |
+| 8 | 982239187 | 986946707 | 4,708 |
+
+The board tripped at full speed while the run was being ended during trial nine, before any ninth underspeed switch. Trial ten never started.
 
 The earlier formal H7 series caught **2/10 planned trials**, with seven timeouts after the switch and one stop before the switch. Most of that session's calibration was unattended. Ambient noise could have affected the calibration, and the cause of the difference remains open. [Formal board trials](results/h7_hardware.md)
 
@@ -186,7 +199,7 @@ The numbers above are only worth something if the test was fair, so the project 
 - **Choose on dev, report on eval.** Every model and tuning choice was made on the development test set. The evaluation set (other machines of the same types, whose normal training clips the models learn from, as in DCASE 2020) was scored once per final model and reported as it came out. Every scoring command refuses the evaluation set unless the config is marked `final: true`.
 - **Three seeds, always.** Every trained model's figure is a mean ± sample std over seeds 0, 1, 2, never a single lucky run. The level meters have no randomness and the board trials are measured runs; both are labelled where they appear.
 - **Baseline first.** The DCASE 2020 autoencoder baseline was reproduced (73.80 ± 0.14 dev AUC, published 73.51) before anything was changed.
-- **Evaluation results are traceable.** Each logged run uses a YAML config and records one row per machine type and seed. The evaluation tables are generated from that log, and a test checks the README's reported figures against the results. The filmed underspeed count comes from the board's serial capture. [Configs](configs/) · [Results log](results/results_log.csv) · [Experiment decisions](DECISIONS.md)
+- **Evaluation results are traceable.** Each logged run uses a YAML config and records one row per machine type and seed. The evaluation tables are generated from that log, and a test checks the README's reported figures against the results. The filmed underspeed table comes from the board's serial capture. [Configs](configs/) · [Results log](results/results_log.csv) · [Experiment decisions](DECISIONS.md)
 
 ## What didn't work
 
