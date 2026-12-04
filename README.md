@@ -9,7 +9,9 @@
 
 *Replay of one fan (machine `id_06`, development test clips, model seed 0, at 8x real time): about two minutes of normal running, then a fault. The yellow light partway through is a real warning that clears by itself without stopping the line. This machine was picked to show how the light works; typical rates are in the tables below.*
 
-[Hardware footage of the board stopping real fans](https://abtinmbm.github.io/projects/andon/)
+https://abtinmbm.github.io/video/andon/sunon-underspeed-stop.mp4
+
+*Sunon (`id_00`), underspeed demonstration. The light turns red, the Pico 2 cuts power, and the fan coasts to a stop.*
 
 ## Two stages, two models
 
@@ -212,17 +214,29 @@ After H7, the board was filmed on the same firmware build and model. These runs 
 
 **Formal 2 of 10 against filmed 8 of 8.** The formal series reused the calibration from the hour of normal running before it (control limit 310.2824). Applying the filmed run's lower limit to the formal series' scores still leaves every one of its seven timeouts without three windows in a row above it. So the difference lies mainly in how the fault itself scored after the switch, not in the limit. The candidate causes recorded after session A are untested: the restart before each trial, drift in the mount since the recordings, and a 10-minute calibration that doesn't cover the normal spread. The sessions also differ in what came before the trials (the formal series followed an hour of running on the same calibration; the filmed one followed its own 10-minute calibration after a reflash) and possibly in room noise, which was not measured. A controlled repeat is the way to tell these apart; until then the formal 2 of 10 stands.
 
+https://abtinmbm.github.io/video/andon/sunon-obstruction.mp4
+
+*Sunon (`id_00`), intake-obstruction demonstration. A card covers part of the intake. The light turns red and the board cuts power. The calibration was disturbed, so the clip shows the shutdown mechanism.*
+
 ### Hardware dashboard replays
 
-These shortened replays show the board's own scores, warning and stop limits, and light during the two single-switch demonstrations. [Hardware footage](https://abtinmbm.github.io/projects/andon/)
+Each shortened dashboard replay shows the board's scores, warning and stop limits, and light. The matching camera clip follows each replay.
 
 ![Sunon id_00 dashboard replay showing the score after the underspeed switch and the red stop light](docs/andon_dashboard_sunon.gif)
 
 *id_00 (Sunon): after the underspeed switch the score hovers between the warning and stop limits, with yellow warnings that clear, until three windows in a row pass the stop limit; the board turns red and cuts the fan's power.*
 
+https://abtinmbm.github.io/video/andon/sunon-underspeed.mp4
+
+*Sunon (`id_00`), single-switch camera footage. The fan slows, yellow warnings clear, and the board eventually turns red and cuts power.*
+
 ![ANVISION A id_01 dashboard replay showing the score after the underspeed switch and the red stop light](docs/andon_dashboard_anvision.gif)
 
 *id_01 (ANVISION A): the score jumps within a few windows of the switch; the board turns red and cuts the fan's power.*
+
+https://abtinmbm.github.io/video/andon/anvision-underspeed.mp4
+
+*ANVISION A (`id_01`), single-switch camera footage. After the speed switch, the yellow warning is followed by a red light and a power cut.*
 
 ## How it's evaluated
 
