@@ -669,3 +669,25 @@ def test_the_committed_h7_table_is_what_the_report_makes_from_the_captures(tmp_p
     h7.main(["report", *paths, "--out", str(out)])
     committed = (ROOT / "results" / "h7_hardware.md").read_text(encoding="utf-8")
     assert out.read_text(encoding="utf-8") == committed
+
+
+def test_the_committed_demo_table_is_what_the_report_makes_from_the_filmed_captures(
+    tmp_path, monkeypatch
+):
+    """The filmed runs are kept out of the log, so their table must say so and must still be
+    exactly what the report makes from the committed captures."""
+    monkeypatch.chdir(ROOT)
+    paths = ["results/h7_video_underspeed.txt", "results/h7_video_card.txt"]
+    out = tmp_path / "demo.md"
+    h7.main(["report", "--demo", *paths, "--out", str(out)])
+    text = out.read_text(encoding="utf-8")
+    assert "not logged in `results/results_log.csv`" in text
+    assert text == (ROOT / "results" / "h7_demo_series.md").read_text(encoding="utf-8")
+
+
+def test_a_demo_report_refuses_to_log(tmp_path, monkeypatch):
+    monkeypatch.chdir(ROOT)
+    path = "results/h7_video_card.txt"
+    with pytest.raises(SystemExit):
+        h7.main(["report", "--demo", "--log", path, "--out", str(tmp_path / "x.md")])
+    assert not (tmp_path / "x.md").exists()

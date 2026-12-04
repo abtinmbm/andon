@@ -146,3 +146,11 @@ def test_results_tables_are_what_the_log_generates(name):
         text = "\n\n".join(simulate.summaries(configs, splits, log=log)) + "\n"
     committed = (ROOT / "results" / name).read_text(encoding="utf-8")
     assert committed.endswith(text), f"results/{name} is stale; regenerate it from the log"
+
+
+@pytest.mark.parametrize("doc", DOCS, ids=lambda p: p.name)
+def test_no_mangled_plus_minus(doc):
+    """A ± saved in the wrong encoding reads "92.13 ? 0.16": the pair check can't see it, so a
+    wrong spread behind it would pass unnoticed."""
+    mangled = re.findall(r"\d \? \d", doc_text(doc))
+    assert not mangled, f"{doc.name} has a mangled ± (shown as ?): {mangled}"

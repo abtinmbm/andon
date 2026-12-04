@@ -1,0 +1,1341 @@
+# andon.h7 series, 2026-12-03T00:18:29+00:00, fan id_00, 10 x underspeed (switch), normal 30 s, config h7_underspeed, tools 6a82cb9
+# pc_s=0.1 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=22937559 t_set_us=22937604 t_pin_us=22937607 pin=0 duty=0 light=green speed=100 want_on=0 kick=0 watch=none phase=idle
+detector watch=none phase=idle light=green trip=none windows=0 calib=0/584 restarts=0 say_dropped=7
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=0.2 sent: fan off
+ack cmd="fan off" result=ok t_rx_us=22946422 t_set_us=22946445 t_pin_us=22946447 pin=0 duty=0 light=green speed=100 want_on=0 kick=0 watch=none phase=idle
+# pc_s=0.2 sent: watch id_00
+ack cmd="watch id_00" result=ok t_rx_us=22948712 t_set_us=22948750 t_pin_us=22948752 pin=0 duty=0 light=green speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=0.2 sent: fan speed 100
+ack cmd="fan speed 100" result=ok t_rx_us=22952030 t_set_us=22952058 t_pin_us=22952061 pin=0 duty=0 light=green speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=0.2 sent: fan on
+ack cmd="fan on" result=ok t_rx_us=22954264 t_set_us=22954276 t_pin_us=22954318 pin=1 duty=100 light=green speed=100 want_on=1 kick=0 watch=id_00 phase=holdoff
+# pc_s=0.2 waiting for the limits (hold-off, then calibration)
+t=25000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=holdoff
+t=30000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=30034577 n=1 fan=id_00 phase=calibrating s=167.6505 light=green
+score t_us=31058262 n=2 fan=id_00 phase=calibrating s=163.6739 light=green
+score t_us=32082948 n=3 fan=id_00 phase=calibrating s=185.6701 light=green
+score t_us=33106633 n=4 fan=id_00 phase=calibrating s=222.7732 light=green
+score t_us=34130328 n=5 fan=id_00 phase=calibrating s=187.8490 light=green
+t=35000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=35154443 n=6 fan=id_00 phase=calibrating s=203.7863 light=green
+score t_us=36179100 n=7 fan=id_00 phase=calibrating s=227.2705 light=green
+score t_us=37202767 n=8 fan=id_00 phase=calibrating s=235.9589 light=green
+score t_us=38226420 n=9 fan=id_00 phase=calibrating s=249.8212 light=green
+score t_us=39251126 n=10 fan=id_00 phase=calibrating s=275.4789 light=green
+t=40000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=40274231 n=11 fan=id_00 phase=calibrating s=228.7346 light=green
+score t_us=41298899 n=12 fan=id_00 phase=calibrating s=201.4045 light=green
+score t_us=42322519 n=13 fan=id_00 phase=calibrating s=189.3568 light=green
+score t_us=43346205 n=14 fan=id_00 phase=calibrating s=163.1150 light=green
+score t_us=44370857 n=15 fan=id_00 phase=calibrating s=182.5394 light=green
+t=45000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=45394945 n=16 fan=id_00 phase=calibrating s=268.1964 light=green
+score t_us=46418638 n=17 fan=id_00 phase=calibrating s=240.2761 light=green
+score t_us=47442261 n=18 fan=id_00 phase=calibrating s=200.8614 light=green
+score t_us=48466908 n=19 fan=id_00 phase=calibrating s=223.9085 light=green
+score t_us=49490553 n=20 fan=id_00 phase=calibrating s=219.3477 light=green
+t=50000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=50514672 n=21 fan=id_00 phase=calibrating s=220.0211 light=green
+score t_us=51538348 n=22 fan=id_00 phase=calibrating s=199.7560 light=green
+score t_us=52563032 n=23 fan=id_00 phase=calibrating s=189.5884 light=green
+score t_us=53586702 n=24 fan=id_00 phase=calibrating s=228.3968 light=green
+score t_us=54610295 n=25 fan=id_00 phase=calibrating s=211.6189 light=green
+t=55001 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=55634322 n=26 fan=id_00 phase=calibrating s=174.1526 light=green
+score t_us=56659033 n=27 fan=id_00 phase=calibrating s=167.5502 light=green
+score t_us=57682684 n=28 fan=id_00 phase=calibrating s=154.5776 light=green
+score t_us=58706359 n=29 fan=id_00 phase=calibrating s=173.6606 light=green
+score t_us=59730997 n=30 fan=id_00 phase=calibrating s=226.6089 light=green
+t=60000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=60755104 n=31 fan=id_00 phase=calibrating s=241.1111 light=green
+score t_us=61778782 n=32 fan=id_00 phase=calibrating s=211.8150 light=green
+score t_us=62802382 n=33 fan=id_00 phase=calibrating s=240.2203 light=green
+score t_us=63827100 n=34 fan=id_00 phase=calibrating s=282.3089 light=green
+score t_us=64850759 n=35 fan=id_00 phase=calibrating s=195.5809 light=green
+t=65000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=65874789 n=36 fan=id_00 phase=calibrating s=176.4502 light=green
+score t_us=66898434 n=37 fan=id_00 phase=calibrating s=199.8000 light=green
+score t_us=67923113 n=38 fan=id_00 phase=calibrating s=202.1855 light=green
+score t_us=68946810 n=39 fan=id_00 phase=calibrating s=182.5856 light=green
+score t_us=69970570 n=40 fan=id_00 phase=calibrating s=268.0789 light=green
+t=70000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=70994365 n=41 fan=id_00 phase=calibrating s=211.9678 light=green
+score t_us=72019067 n=42 fan=id_00 phase=calibrating s=183.7594 light=green
+score t_us=73042706 n=43 fan=id_00 phase=calibrating s=199.2041 light=green
+score t_us=74066338 n=44 fan=id_00 phase=calibrating s=208.3648 light=green
+t=75000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=75090399 n=45 fan=id_00 phase=calibrating s=229.8761 light=green
+score t_us=76115026 n=46 fan=id_00 phase=calibrating s=177.6980 light=green
+score t_us=77138661 n=47 fan=id_00 phase=calibrating s=156.3071 light=green
+score t_us=78162288 n=48 fan=id_00 phase=calibrating s=191.9772 light=green
+score t_us=79186972 n=49 fan=id_00 phase=calibrating s=182.8226 light=green
+t=80000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=80211056 n=50 fan=id_00 phase=calibrating s=221.2306 light=green
+score t_us=81234678 n=51 fan=id_00 phase=calibrating s=271.8766 light=green
+score t_us=82258327 n=52 fan=id_00 phase=calibrating s=192.8865 light=green
+score t_us=83282998 n=53 fan=id_00 phase=calibrating s=140.9109 light=green
+score t_us=84306609 n=54 fan=id_00 phase=calibrating s=137.8210 light=green
+t=85000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=85330705 n=55 fan=id_00 phase=calibrating s=133.7178 light=green
+score t_us=86354376 n=56 fan=id_00 phase=calibrating s=164.7589 light=green
+score t_us=87379083 n=57 fan=id_00 phase=calibrating s=164.0139 light=green
+score t_us=88402746 n=58 fan=id_00 phase=calibrating s=157.8844 light=green
+score t_us=89426378 n=59 fan=id_00 phase=calibrating s=166.9698 light=green
+t=90000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=90450469 n=60 fan=id_00 phase=calibrating s=176.7559 light=green
+score t_us=91475163 n=61 fan=id_00 phase=calibrating s=205.4052 light=green
+score t_us=92498849 n=62 fan=id_00 phase=calibrating s=206.8574 light=green
+score t_us=93522501 n=63 fan=id_00 phase=calibrating s=174.1739 light=green
+score t_us=94546184 n=64 fan=id_00 phase=calibrating s=150.9461 light=green
+t=95000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=95570223 n=65 fan=id_00 phase=calibrating s=171.2041 light=green
+score t_us=96594929 n=66 fan=id_00 phase=calibrating s=200.7954 light=green
+score t_us=97618621 n=67 fan=id_00 phase=calibrating s=144.2361 light=green
+score t_us=98642308 n=68 fan=id_00 phase=calibrating s=135.7381 light=green
+score t_us=99667067 n=69 fan=id_00 phase=calibrating s=162.0691 light=green
+t=100000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=100691101 n=70 fan=id_00 phase=calibrating s=178.0547 light=green
+score t_us=101714839 n=71 fan=id_00 phase=calibrating s=167.7872 light=green
+score t_us=102738551 n=72 fan=id_00 phase=calibrating s=149.9403 light=green
+score t_us=103762239 n=73 fan=id_00 phase=calibrating s=133.8706 light=green
+score t_us=104786919 n=74 fan=id_00 phase=calibrating s=146.9699 light=green
+t=105000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=105811001 n=75 fan=id_00 phase=calibrating s=158.7304 light=green
+score t_us=106834689 n=76 fan=id_00 phase=calibrating s=169.0884 light=green
+score t_us=107858382 n=77 fan=id_00 phase=calibrating s=187.4697 light=green
+score t_us=108883111 n=78 fan=id_00 phase=calibrating s=175.2238 light=green
+score t_us=109906786 n=79 fan=id_00 phase=calibrating s=201.6731 light=green
+t=110000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=110930850 n=80 fan=id_00 phase=calibrating s=206.7074 light=green
+score t_us=111954478 n=81 fan=id_00 phase=calibrating s=232.3682 light=green
+score t_us=112979112 n=82 fan=id_00 phase=calibrating s=179.4384 light=green
+score t_us=114002805 n=83 fan=id_00 phase=calibrating s=161.6384 light=green
+t=115000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=115026710 n=84 fan=id_00 phase=calibrating s=159.7529 light=green
+score t_us=116050537 n=85 fan=id_00 phase=calibrating s=141.7866 light=green
+score t_us=117075173 n=86 fan=id_00 phase=calibrating s=153.2768 light=green
+score t_us=118098802 n=87 fan=id_00 phase=calibrating s=168.9636 light=green
+score t_us=119122503 n=88 fan=id_00 phase=calibrating s=185.1931 light=green
+t=120000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=120146675 n=89 fan=id_00 phase=calibrating s=183.6321 light=green
+score t_us=121170363 n=90 fan=id_00 phase=calibrating s=212.8697 light=green
+score t_us=122195135 n=91 fan=id_00 phase=calibrating s=219.4256 light=green
+score t_us=123218788 n=92 fan=id_00 phase=calibrating s=218.6214 light=green
+score t_us=124242452 n=93 fan=id_00 phase=calibrating s=228.6498 light=green
+t=125000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=125266511 n=94 fan=id_00 phase=calibrating s=136.6862 light=green
+score t_us=126290198 n=95 fan=id_00 phase=calibrating s=372.4145 light=green
+score t_us=127314915 n=96 fan=id_00 phase=calibrating s=491.6827 light=green
+score t_us=128338564 n=97 fan=id_00 phase=calibrating s=157.5483 light=green
+score t_us=129362246 n=98 fan=id_00 phase=calibrating s=175.3934 light=green
+t=130000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=130386388 n=99 fan=id_00 phase=calibrating s=189.0402 light=green
+score t_us=131411117 n=100 fan=id_00 phase=calibrating s=209.7614 light=green
+score t_us=132434707 n=101 fan=id_00 phase=calibrating s=155.5902 light=green
+score t_us=133458392 n=102 fan=id_00 phase=calibrating s=149.7104 light=green
+score t_us=134483060 n=103 fan=id_00 phase=calibrating s=140.7218 light=green
+t=135000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=135506178 n=104 fan=id_00 phase=calibrating s=136.1059 light=green
+score t_us=136530871 n=105 fan=id_00 phase=calibrating s=157.3141 light=green
+score t_us=137554572 n=106 fan=id_00 phase=calibrating s=183.4500 light=green
+score t_us=138578290 n=107 fan=id_00 phase=calibrating s=183.5447 light=green
+score t_us=139602958 n=108 fan=id_00 phase=calibrating s=158.5481 light=green
+t=140000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=140627000 n=109 fan=id_00 phase=calibrating s=177.8632 light=green
+score t_us=141650702 n=110 fan=id_00 phase=calibrating s=181.9166 light=green
+score t_us=142674391 n=111 fan=id_00 phase=calibrating s=174.7042 light=green
+score t_us=143699086 n=112 fan=id_00 phase=calibrating s=171.5015 light=green
+score t_us=144722757 n=113 fan=id_00 phase=calibrating s=142.9219 light=green
+t=145000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=145746809 n=114 fan=id_00 phase=calibrating s=120.7934 light=green
+score t_us=146770559 n=115 fan=id_00 phase=calibrating s=136.4160 light=green
+score t_us=147794201 n=116 fan=id_00 phase=calibrating s=146.3591 light=green
+score t_us=148818887 n=117 fan=id_00 phase=calibrating s=166.4528 light=green
+score t_us=149842596 n=118 fan=id_00 phase=calibrating s=203.9789 light=green
+t=150000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=150866669 n=119 fan=id_00 phase=calibrating s=207.7342 light=green
+score t_us=151890348 n=120 fan=id_00 phase=calibrating s=197.5437 light=green
+score t_us=152915055 n=121 fan=id_00 phase=calibrating s=208.6324 light=green
+score t_us=153938715 n=122 fan=id_00 phase=calibrating s=166.6743 light=green
+score t_us=154962408 n=123 fan=id_00 phase=calibrating s=200.3235 light=green
+t=155000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=155986449 n=124 fan=id_00 phase=calibrating s=225.4905 light=green
+score t_us=157011101 n=125 fan=id_00 phase=calibrating s=193.6333 light=green
+score t_us=158034749 n=126 fan=id_00 phase=calibrating s=169.8998 light=green
+score t_us=159058505 n=127 fan=id_00 phase=calibrating s=204.7325 light=green
+t=160000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=160082623 n=128 fan=id_00 phase=calibrating s=182.4191 light=green
+score t_us=161106318 n=129 fan=id_00 phase=calibrating s=151.2554 light=green
+score t_us=162131034 n=130 fan=id_00 phase=calibrating s=124.4869 light=green
+score t_us=163154672 n=131 fan=id_00 phase=calibrating s=169.3564 light=green
+score t_us=164178337 n=132 fan=id_00 phase=calibrating s=147.2235 light=green
+t=165000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=165202396 n=133 fan=id_00 phase=calibrating s=141.8448 light=green
+score t_us=166227158 n=134 fan=id_00 phase=calibrating s=137.9010 light=green
+score t_us=167250770 n=135 fan=id_00 phase=calibrating s=147.6644 light=green
+score t_us=168274491 n=136 fan=id_00 phase=calibrating s=131.6456 light=green
+score t_us=169299146 n=137 fan=id_00 phase=calibrating s=113.3576 light=green
+t=170000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=170322203 n=138 fan=id_00 phase=calibrating s=139.1449 light=green
+score t_us=171346882 n=139 fan=id_00 phase=calibrating s=154.6064 light=green
+score t_us=172370592 n=140 fan=id_00 phase=calibrating s=147.0308 light=green
+score t_us=173394256 n=141 fan=id_00 phase=calibrating s=176.9492 light=green
+score t_us=174418968 n=142 fan=id_00 phase=calibrating s=167.2898 light=green
+t=175000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=175443132 n=143 fan=id_00 phase=calibrating s=166.9599 light=green
+score t_us=176466814 n=144 fan=id_00 phase=calibrating s=154.5180 light=green
+score t_us=177490441 n=145 fan=id_00 phase=calibrating s=116.8540 light=green
+score t_us=178515054 n=146 fan=id_00 phase=calibrating s=142.2578 light=green
+score t_us=179538724 n=147 fan=id_00 phase=calibrating s=158.0085 light=green
+t=180001 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=180562762 n=148 fan=id_00 phase=calibrating s=148.3734 light=green
+score t_us=181586471 n=149 fan=id_00 phase=calibrating s=156.6501 light=green
+score t_us=182611138 n=150 fan=id_00 phase=calibrating s=183.7325 light=green
+score t_us=183634816 n=151 fan=id_00 phase=calibrating s=140.2408 light=green
+score t_us=184658510 n=152 fan=id_00 phase=calibrating s=144.8134 light=green
+t=185000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=185682636 n=153 fan=id_00 phase=calibrating s=120.5594 light=green
+score t_us=186706290 n=154 fan=id_00 phase=calibrating s=131.4752 light=green
+score t_us=187730993 n=155 fan=id_00 phase=calibrating s=121.1229 light=green
+score t_us=188754651 n=156 fan=id_00 phase=calibrating s=120.3301 light=green
+score t_us=189778307 n=157 fan=id_00 phase=calibrating s=129.1115 light=green
+t=190000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=190802410 n=158 fan=id_00 phase=calibrating s=143.4331 light=green
+score t_us=191827117 n=159 fan=id_00 phase=calibrating s=192.6071 light=green
+score t_us=192850806 n=160 fan=id_00 phase=calibrating s=182.3894 light=green
+score t_us=193874507 n=161 fan=id_00 phase=calibrating s=179.7360 light=green
+score t_us=194899166 n=162 fan=id_00 phase=calibrating s=188.9384 light=green
+t=195000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=195922187 n=163 fan=id_00 phase=calibrating s=167.2288 light=green
+score t_us=196946880 n=164 fan=id_00 phase=calibrating s=154.7701 light=green
+score t_us=197970511 n=165 fan=id_00 phase=calibrating s=128.5422 light=green
+score t_us=198994234 n=166 fan=id_00 phase=calibrating s=145.4394 light=green
+t=200000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=200018189 n=167 fan=id_00 phase=calibrating s=130.7713 light=green
+score t_us=201042950 n=168 fan=id_00 phase=calibrating s=144.0666 light=green
+score t_us=202066589 n=169 fan=id_00 phase=calibrating s=132.8983 light=green
+score t_us=203090222 n=170 fan=id_00 phase=calibrating s=118.3437 light=green
+score t_us=204114863 n=171 fan=id_00 phase=calibrating s=146.7457 light=green
+t=205000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=205138934 n=172 fan=id_00 phase=calibrating s=164.0207 light=green
+score t_us=206162608 n=173 fan=id_00 phase=calibrating s=143.2256 light=green
+score t_us=207186263 n=174 fan=id_00 phase=calibrating s=120.1234 light=green
+score t_us=208210918 n=175 fan=id_00 phase=calibrating s=110.2956 light=green
+score t_us=209234581 n=176 fan=id_00 phase=calibrating s=138.2798 light=green
+t=210000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=210258652 n=177 fan=id_00 phase=calibrating s=133.3855 light=green
+score t_us=211282358 n=178 fan=id_00 phase=calibrating s=132.6990 light=green
+score t_us=212307066 n=179 fan=id_00 phase=calibrating s=113.4821 light=green
+score t_us=213330699 n=180 fan=id_00 phase=calibrating s=188.6786 light=green
+score t_us=214354360 n=181 fan=id_00 phase=calibrating s=192.1125 light=green
+t=215000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=215378435 n=182 fan=id_00 phase=calibrating s=144.3298 light=green
+score t_us=216403112 n=183 fan=id_00 phase=calibrating s=154.9324 light=green
+score t_us=217426812 n=184 fan=id_00 phase=calibrating s=159.7248 light=green
+score t_us=218450480 n=185 fan=id_00 phase=calibrating s=151.2448 light=green
+score t_us=219475133 n=186 fan=id_00 phase=calibrating s=130.0238 light=green
+t=220000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=220498244 n=187 fan=id_00 phase=calibrating s=161.3325 light=green
+score t_us=221522946 n=188 fan=id_00 phase=calibrating s=177.4617 light=green
+score t_us=222546602 n=189 fan=id_00 phase=calibrating s=160.1557 light=green
+score t_us=223570320 n=190 fan=id_00 phase=calibrating s=150.2095 light=green
+score t_us=224594992 n=191 fan=id_00 phase=calibrating s=129.1566 light=green
+t=225000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=225619064 n=192 fan=id_00 phase=calibrating s=144.9406 light=green
+score t_us=226642734 n=193 fan=id_00 phase=calibrating s=136.6947 light=green
+score t_us=227666376 n=194 fan=id_00 phase=calibrating s=119.8011 light=green
+score t_us=228691099 n=195 fan=id_00 phase=calibrating s=114.4590 light=green
+score t_us=229714747 n=196 fan=id_00 phase=calibrating s=131.6930 light=green
+t=230000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=230738864 n=197 fan=id_00 phase=calibrating s=141.0727 light=green
+score t_us=231762503 n=198 fan=id_00 phase=calibrating s=160.2734 light=green
+score t_us=232786195 n=199 fan=id_00 phase=calibrating s=158.7665 light=green
+score t_us=233810910 n=200 fan=id_00 phase=calibrating s=132.4686 light=green
+score t_us=234834562 n=201 fan=id_00 phase=calibrating s=152.2975 light=green
+t=235000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=235858687 n=202 fan=id_00 phase=calibrating s=126.5978 light=green
+score t_us=236882425 n=203 fan=id_00 phase=calibrating s=118.0460 light=green
+score t_us=237907117 n=204 fan=id_00 phase=calibrating s=124.6083 light=green
+score t_us=238930769 n=205 fan=id_00 phase=calibrating s=143.1630 light=green
+score t_us=239954484 n=206 fan=id_00 phase=calibrating s=141.9234 light=green
+t=240000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=240978419 n=207 fan=id_00 phase=calibrating s=185.6508 light=green
+score t_us=242003047 n=208 fan=id_00 phase=calibrating s=157.6712 light=green
+score t_us=243026789 n=209 fan=id_00 phase=calibrating s=131.9487 light=green
+score t_us=244050481 n=210 fan=id_00 phase=calibrating s=149.3959 light=green
+t=245000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=245074516 n=211 fan=id_00 phase=calibrating s=163.1136 light=green
+score t_us=246098278 n=212 fan=id_00 phase=calibrating s=153.6080 light=green
+score t_us=247122948 n=213 fan=id_00 phase=calibrating s=135.8712 light=green
+score t_us=248146643 n=214 fan=id_00 phase=calibrating s=224.0436 light=green
+score t_us=249170276 n=215 fan=id_00 phase=calibrating s=249.2241 light=green
+t=250000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=250194296 n=216 fan=id_00 phase=calibrating s=150.9717 light=green
+score t_us=251218940 n=217 fan=id_00 phase=calibrating s=160.8626 light=green
+score t_us=252242632 n=218 fan=id_00 phase=calibrating s=155.2903 light=green
+score t_us=253266339 n=219 fan=id_00 phase=calibrating s=167.8200 light=green
+score t_us=254291055 n=220 fan=id_00 phase=calibrating s=184.6963 light=green
+t=255000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=255315101 n=221 fan=id_00 phase=calibrating s=145.9013 light=green
+score t_us=256338806 n=222 fan=id_00 phase=calibrating s=154.3629 light=green
+score t_us=257362485 n=223 fan=id_00 phase=calibrating s=170.2672 light=green
+score t_us=258387087 n=224 fan=id_00 phase=calibrating s=152.1333 light=green
+score t_us=259410772 n=225 fan=id_00 phase=calibrating s=169.8893 light=green
+t=260000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=260434848 n=226 fan=id_00 phase=calibrating s=184.8725 light=green
+score t_us=261458541 n=227 fan=id_00 phase=calibrating s=151.1792 light=green
+score t_us=262482197 n=228 fan=id_00 phase=calibrating s=165.1023 light=green
+score t_us=263506903 n=229 fan=id_00 phase=calibrating s=167.6852 light=green
+score t_us=264530523 n=230 fan=id_00 phase=calibrating s=127.1113 light=green
+t=265000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=265554665 n=231 fan=id_00 phase=calibrating s=103.8970 light=green
+score t_us=266578365 n=232 fan=id_00 phase=calibrating s=158.0787 light=green
+score t_us=267603077 n=233 fan=id_00 phase=calibrating s=204.0726 light=green
+score t_us=268626776 n=234 fan=id_00 phase=calibrating s=129.7265 light=green
+score t_us=269650432 n=235 fan=id_00 phase=calibrating s=102.6510 light=green
+t=270000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=270674539 n=236 fan=id_00 phase=calibrating s=143.1838 light=green
+score t_us=271698265 n=237 fan=id_00 phase=calibrating s=148.6941 light=green
+score t_us=272722918 n=238 fan=id_00 phase=calibrating s=152.1752 light=green
+score t_us=273746579 n=239 fan=id_00 phase=calibrating s=147.4927 light=green
+score t_us=274770221 n=240 fan=id_00 phase=calibrating s=129.4443 light=green
+t=275000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=275794264 n=241 fan=id_00 phase=calibrating s=145.7279 light=green
+score t_us=276818958 n=242 fan=id_00 phase=calibrating s=164.2823 light=green
+score t_us=277842710 n=243 fan=id_00 phase=calibrating s=137.3786 light=green
+score t_us=278866396 n=244 fan=id_00 phase=calibrating s=118.4244 light=green
+score t_us=279891129 n=245 fan=id_00 phase=calibrating s=128.4275 light=green
+t=280000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=280914177 n=246 fan=id_00 phase=calibrating s=122.2397 light=green
+score t_us=281938830 n=247 fan=id_00 phase=calibrating s=130.1487 light=green
+score t_us=282962494 n=248 fan=id_00 phase=calibrating s=132.8009 light=green
+score t_us=283987165 n=249 fan=id_00 phase=calibrating s=143.5080 light=green
+t=285000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=285011100 n=250 fan=id_00 phase=calibrating s=172.0604 light=green
+score t_us=286034889 n=251 fan=id_00 phase=calibrating s=183.1463 light=green
+score t_us=287058592 n=252 fan=id_00 phase=calibrating s=192.7249 light=green
+score t_us=288082214 n=253 fan=id_00 phase=calibrating s=162.5253 light=green
+score t_us=289106850 n=254 fan=id_00 phase=calibrating s=147.3920 light=green
+t=290000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=290130907 n=255 fan=id_00 phase=calibrating s=121.0080 light=green
+score t_us=291154527 n=256 fan=id_00 phase=calibrating s=132.3915 light=green
+score t_us=292178222 n=257 fan=id_00 phase=calibrating s=117.4930 light=green
+score t_us=293202892 n=258 fan=id_00 phase=calibrating s=140.4739 light=green
+score t_us=294226587 n=259 fan=id_00 phase=calibrating s=120.5136 light=green
+t=295000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=295250699 n=260 fan=id_00 phase=calibrating s=136.3956 light=green
+score t_us=296274418 n=261 fan=id_00 phase=calibrating s=152.8025 light=green
+score t_us=297299114 n=262 fan=id_00 phase=calibrating s=157.5293 light=green
+score t_us=298322757 n=263 fan=id_00 phase=calibrating s=150.1003 light=green
+score t_us=299346414 n=264 fan=id_00 phase=calibrating s=121.7638 light=green
+t=300000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=300370479 n=265 fan=id_00 phase=calibrating s=137.5537 light=green
+score t_us=301395168 n=266 fan=id_00 phase=calibrating s=139.1357 light=green
+score t_us=302418809 n=267 fan=id_00 phase=calibrating s=125.4525 light=green
+score t_us=303442473 n=268 fan=id_00 phase=calibrating s=131.8528 light=green
+score t_us=304466186 n=269 fan=id_00 phase=calibrating s=121.1842 light=green
+t=305000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=305490266 n=270 fan=id_00 phase=calibrating s=156.8625 light=green
+score t_us=306514978 n=271 fan=id_00 phase=calibrating s=148.1505 light=green
+score t_us=307538624 n=272 fan=id_00 phase=calibrating s=127.0441 light=green
+score t_us=308562330 n=273 fan=id_00 phase=calibrating s=106.9552 light=green
+score t_us=309587094 n=274 fan=id_00 phase=calibrating s=120.2409 light=green
+t=310000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=310610202 n=275 fan=id_00 phase=calibrating s=143.4471 light=green
+score t_us=311634826 n=276 fan=id_00 phase=calibrating s=125.8173 light=green
+score t_us=312658514 n=277 fan=id_00 phase=calibrating s=116.1761 light=green
+score t_us=313682176 n=278 fan=id_00 phase=calibrating s=143.5751 light=green
+score t_us=314706839 n=279 fan=id_00 phase=calibrating s=241.3108 light=green
+t=315000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=315730896 n=280 fan=id_00 phase=calibrating s=226.0119 light=green
+score t_us=316754593 n=281 fan=id_00 phase=calibrating s=140.6143 light=green
+score t_us=317778246 n=282 fan=id_00 phase=calibrating s=134.2113 light=green
+score t_us=318802898 n=283 fan=id_00 phase=calibrating s=134.6809 light=green
+score t_us=319826519 n=284 fan=id_00 phase=calibrating s=192.1815 light=green
+t=320000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=320850603 n=285 fan=id_00 phase=calibrating s=162.0751 light=green
+score t_us=321874258 n=286 fan=id_00 phase=calibrating s=143.6961 light=green
+score t_us=322898896 n=287 fan=id_00 phase=calibrating s=179.4887 light=green
+score t_us=323922628 n=288 fan=id_00 phase=calibrating s=181.9435 light=green
+score t_us=324946273 n=289 fan=id_00 phase=calibrating s=184.2240 light=green
+t=325000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=325970328 n=290 fan=id_00 phase=calibrating s=148.4817 light=green
+score t_us=326995021 n=291 fan=id_00 phase=calibrating s=132.3632 light=green
+score t_us=328018641 n=292 fan=id_00 phase=calibrating s=149.3884 light=green
+score t_us=329042290 n=293 fan=id_00 phase=calibrating s=128.6883 light=green
+t=330000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=330066354 n=294 fan=id_00 phase=calibrating s=132.4882 light=green
+score t_us=331091052 n=295 fan=id_00 phase=calibrating s=121.8792 light=green
+score t_us=332114690 n=296 fan=id_00 phase=calibrating s=120.9884 light=green
+score t_us=333138285 n=297 fan=id_00 phase=calibrating s=143.9196 light=green
+score t_us=334162987 n=298 fan=id_00 phase=calibrating s=154.9477 light=green
+t=335000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=335187119 n=299 fan=id_00 phase=calibrating s=152.1839 light=green
+score t_us=336210784 n=300 fan=id_00 phase=calibrating s=154.4792 light=green
+score t_us=337234474 n=301 fan=id_00 phase=calibrating s=135.6794 light=green
+score t_us=338259142 n=302 fan=id_00 phase=calibrating s=104.7044 light=green
+score t_us=339282825 n=303 fan=id_00 phase=calibrating s=119.5053 light=green
+t=340000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=340306904 n=304 fan=id_00 phase=calibrating s=140.7254 light=green
+score t_us=341330651 n=305 fan=id_00 phase=calibrating s=144.2034 light=green
+score t_us=342354359 n=306 fan=id_00 phase=calibrating s=154.6329 light=green
+score t_us=343379109 n=307 fan=id_00 phase=calibrating s=161.7822 light=green
+score t_us=344402775 n=308 fan=id_00 phase=calibrating s=130.2323 light=green
+t=345000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=345426858 n=309 fan=id_00 phase=calibrating s=120.5430 light=green
+score t_us=346450526 n=310 fan=id_00 phase=calibrating s=127.1237 light=green
+score t_us=347474187 n=311 fan=id_00 phase=calibrating s=137.0729 light=green
+score t_us=348498937 n=312 fan=id_00 phase=calibrating s=120.4370 light=green
+score t_us=349522601 n=313 fan=id_00 phase=calibrating s=137.7751 light=green
+t=350000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=350546627 n=314 fan=id_00 phase=calibrating s=172.7467 light=green
+score t_us=351570335 n=315 fan=id_00 phase=calibrating s=196.5440 light=green
+score t_us=352595015 n=316 fan=id_00 phase=calibrating s=181.8880 light=green
+score t_us=353618667 n=317 fan=id_00 phase=calibrating s=152.8030 light=green
+score t_us=354642355 n=318 fan=id_00 phase=calibrating s=173.4783 light=green
+t=355000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=355666395 n=319 fan=id_00 phase=calibrating s=178.6933 light=green
+score t_us=356691080 n=320 fan=id_00 phase=calibrating s=144.6961 light=green
+score t_us=357714670 n=321 fan=id_00 phase=calibrating s=176.6657 light=green
+score t_us=358738339 n=322 fan=id_00 phase=calibrating s=156.9602 light=green
+score t_us=359763009 n=323 fan=id_00 phase=calibrating s=156.0545 light=green
+t=360000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=360787117 n=324 fan=id_00 phase=calibrating s=166.0617 light=green
+score t_us=361810740 n=325 fan=id_00 phase=calibrating s=178.2209 light=green
+score t_us=362834453 n=326 fan=id_00 phase=calibrating s=197.6358 light=green
+score t_us=363859135 n=327 fan=id_00 phase=calibrating s=159.9445 light=green
+score t_us=364882828 n=328 fan=id_00 phase=calibrating s=141.8014 light=green
+t=365000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=365906919 n=329 fan=id_00 phase=calibrating s=163.6135 light=green
+score t_us=366930571 n=330 fan=id_00 phase=calibrating s=157.9268 light=green
+score t_us=367954216 n=331 fan=id_00 phase=calibrating s=158.3594 light=green
+score t_us=368978925 n=332 fan=id_00 phase=calibrating s=162.6551 light=green
+t=370000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=370002812 n=333 fan=id_00 phase=calibrating s=165.8347 light=green
+score t_us=371026604 n=334 fan=id_00 phase=calibrating s=144.9245 light=green
+score t_us=372050327 n=335 fan=id_00 phase=calibrating s=151.7919 light=green
+score t_us=373074997 n=336 fan=id_00 phase=calibrating s=150.1245 light=green
+score t_us=374098673 n=337 fan=id_00 phase=calibrating s=130.2634 light=green
+t=375000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=375122714 n=338 fan=id_00 phase=calibrating s=133.5094 light=green
+score t_us=376146347 n=339 fan=id_00 phase=calibrating s=126.1065 light=green
+score t_us=377170978 n=340 fan=id_00 phase=calibrating s=370.8784 light=green
+score t_us=378194625 n=341 fan=id_00 phase=calibrating s=362.6092 light=green
+score t_us=379218320 n=342 fan=id_00 phase=calibrating s=145.1789 light=green
+t=380000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=380242361 n=343 fan=id_00 phase=calibrating s=108.2563 light=green
+score t_us=381267093 n=344 fan=id_00 phase=calibrating s=131.5571 light=green
+score t_us=382290748 n=345 fan=id_00 phase=calibrating s=131.5995 light=green
+score t_us=383314386 n=346 fan=id_00 phase=calibrating s=151.5513 light=green
+score t_us=384339056 n=347 fan=id_00 phase=calibrating s=130.0585 light=green
+t=385000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=385363163 n=348 fan=id_00 phase=calibrating s=108.0615 light=green
+score t_us=386386799 n=349 fan=id_00 phase=calibrating s=116.7537 light=green
+score t_us=387410464 n=350 fan=id_00 phase=calibrating s=138.1471 light=green
+score t_us=388434225 n=351 fan=id_00 phase=calibrating s=120.5473 light=green
+score t_us=389458917 n=352 fan=id_00 phase=calibrating s=105.7701 light=green
+t=390000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=390482993 n=353 fan=id_00 phase=calibrating s=103.1844 light=green
+score t_us=391506649 n=354 fan=id_00 phase=calibrating s=119.6951 light=green
+score t_us=392530284 n=355 fan=id_00 phase=calibrating s=130.2598 light=green
+score t_us=393554973 n=356 fan=id_00 phase=calibrating s=149.2309 light=green
+score t_us=394578687 n=357 fan=id_00 phase=calibrating s=169.2576 light=green
+t=395000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=395602717 n=358 fan=id_00 phase=calibrating s=133.0420 light=green
+score t_us=396626443 n=359 fan=id_00 phase=calibrating s=143.8170 light=green
+score t_us=397651122 n=360 fan=id_00 phase=calibrating s=153.9977 light=green
+score t_us=398674779 n=361 fan=id_00 phase=calibrating s=154.2876 light=green
+score t_us=399698420 n=362 fan=id_00 phase=calibrating s=168.3413 light=green
+t=400000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=400722512 n=363 fan=id_00 phase=calibrating s=192.0571 light=green
+score t_us=401746185 n=364 fan=id_00 phase=calibrating s=191.7664 light=green
+score t_us=402770871 n=365 fan=id_00 phase=calibrating s=200.2115 light=green
+score t_us=403794604 n=366 fan=id_00 phase=calibrating s=195.5600 light=green
+score t_us=404818299 n=367 fan=id_00 phase=calibrating s=196.4841 light=green
+t=405000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=405842323 n=368 fan=id_00 phase=calibrating s=214.1365 light=green
+score t_us=406867018 n=369 fan=id_00 phase=calibrating s=231.1173 light=green
+score t_us=407890676 n=370 fan=id_00 phase=calibrating s=208.6718 light=green
+score t_us=408914334 n=371 fan=id_00 phase=calibrating s=163.5192 light=green
+score t_us=409939083 n=372 fan=id_00 phase=calibrating s=169.7711 light=green
+t=410000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=410963137 n=373 fan=id_00 phase=calibrating s=198.7430 light=green
+score t_us=411986865 n=374 fan=id_00 phase=calibrating s=158.3813 light=green
+score t_us=413010532 n=375 fan=id_00 phase=calibrating s=121.4705 light=green
+score t_us=414034272 n=376 fan=id_00 phase=calibrating s=126.5001 light=green
+t=415000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=415058254 n=377 fan=id_00 phase=calibrating s=126.7172 light=green
+score t_us=416082907 n=378 fan=id_00 phase=calibrating s=132.8416 light=green
+score t_us=417106538 n=379 fan=id_00 phase=calibrating s=153.1358 light=green
+score t_us=418130300 n=380 fan=id_00 phase=calibrating s=182.9801 light=green
+score t_us=419154976 n=381 fan=id_00 phase=calibrating s=174.3913 light=green
+t=420000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=420179065 n=382 fan=id_00 phase=calibrating s=153.0967 light=green
+score t_us=421202806 n=383 fan=id_00 phase=calibrating s=136.1991 light=green
+score t_us=422226507 n=384 fan=id_00 phase=calibrating s=121.8103 light=green
+score t_us=423250182 n=385 fan=id_00 phase=calibrating s=148.7382 light=green
+score t_us=424274825 n=386 fan=id_00 phase=calibrating s=155.4931 light=green
+t=425000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=425298910 n=387 fan=id_00 phase=calibrating s=171.3637 light=green
+score t_us=426322572 n=388 fan=id_00 phase=calibrating s=188.9683 light=green
+score t_us=427346250 n=389 fan=id_00 phase=calibrating s=214.0494 light=green
+score t_us=428370927 n=390 fan=id_00 phase=calibrating s=188.2650 light=green
+score t_us=429394578 n=391 fan=id_00 phase=calibrating s=150.5529 light=green
+t=430000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=430418649 n=392 fan=id_00 phase=calibrating s=152.3564 light=green
+score t_us=431442269 n=393 fan=id_00 phase=calibrating s=145.6090 light=green
+score t_us=432466908 n=394 fan=id_00 phase=calibrating s=143.6915 light=green
+score t_us=433490562 n=395 fan=id_00 phase=calibrating s=148.5341 light=green
+score t_us=434514228 n=396 fan=id_00 phase=calibrating s=128.6086 light=green
+t=435000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=435538269 n=397 fan=id_00 phase=calibrating s=135.6255 light=green
+score t_us=436562905 n=398 fan=id_00 phase=calibrating s=120.4128 light=green
+score t_us=437586578 n=399 fan=id_00 phase=calibrating s=108.8036 light=green
+score t_us=438610283 n=400 fan=id_00 phase=calibrating s=115.0685 light=green
+score t_us=439634943 n=401 fan=id_00 phase=calibrating s=122.1676 light=green
+t=440000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=440659038 n=402 fan=id_00 phase=calibrating s=141.9684 light=green
+score t_us=441682726 n=403 fan=id_00 phase=calibrating s=120.9134 light=green
+score t_us=442706399 n=404 fan=id_00 phase=calibrating s=118.0818 light=green
+score t_us=443731018 n=405 fan=id_00 phase=calibrating s=138.3967 light=green
+score t_us=444754687 n=406 fan=id_00 phase=calibrating s=145.2970 light=green
+t=445000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=445778771 n=407 fan=id_00 phase=calibrating s=141.4671 light=green
+score t_us=446802391 n=408 fan=id_00 phase=calibrating s=139.8926 light=green
+score t_us=447827009 n=409 fan=id_00 phase=calibrating s=151.1589 light=green
+score t_us=448850651 n=410 fan=id_00 phase=calibrating s=161.5168 light=green
+score t_us=449874409 n=411 fan=id_00 phase=calibrating s=149.7898 light=green
+t=450000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=450898496 n=412 fan=id_00 phase=calibrating s=128.8315 light=green
+score t_us=451922174 n=413 fan=id_00 phase=calibrating s=117.1560 light=green
+score t_us=452946858 n=414 fan=id_00 phase=calibrating s=141.6726 light=green
+score t_us=453970537 n=415 fan=id_00 phase=calibrating s=164.7356 light=green
+score t_us=454994178 n=416 fan=id_00 phase=calibrating s=138.1402 light=green
+t=455004 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=456018991 n=417 fan=id_00 phase=calibrating s=142.1544 light=green
+score t_us=457042645 n=418 fan=id_00 phase=calibrating s=157.2634 light=green
+score t_us=458066289 n=419 fan=id_00 phase=calibrating s=160.5000 light=green
+score t_us=459090945 n=420 fan=id_00 phase=calibrating s=288.6750 light=green
+t=460000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=460115053 n=421 fan=id_00 phase=calibrating s=225.5719 light=green
+score t_us=461138730 n=422 fan=id_00 phase=calibrating s=140.0215 light=green
+score t_us=462162413 n=423 fan=id_00 phase=calibrating s=136.0285 light=green
+score t_us=463187094 n=424 fan=id_00 phase=calibrating s=173.4573 light=green
+score t_us=464210705 n=425 fan=id_00 phase=calibrating s=144.2766 light=green
+t=465000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=465234700 n=426 fan=id_00 phase=calibrating s=119.5215 light=green
+score t_us=466258346 n=427 fan=id_00 phase=calibrating s=135.9062 light=green
+score t_us=467283111 n=428 fan=id_00 phase=calibrating s=143.6194 light=green
+score t_us=468306780 n=429 fan=id_00 phase=calibrating s=169.3112 light=green
+score t_us=469330390 n=430 fan=id_00 phase=calibrating s=144.8050 light=green
+t=470000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=470354520 n=431 fan=id_00 phase=calibrating s=148.1510 light=green
+score t_us=471378174 n=432 fan=id_00 phase=calibrating s=173.3876 light=green
+score t_us=472402829 n=433 fan=id_00 phase=calibrating s=183.3707 light=green
+score t_us=473426500 n=434 fan=id_00 phase=calibrating s=153.4530 light=green
+score t_us=474450203 n=435 fan=id_00 phase=calibrating s=194.7615 light=green
+t=475000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=475474276 n=436 fan=id_00 phase=calibrating s=237.8438 light=green
+score t_us=476498972 n=437 fan=id_00 phase=calibrating s=197.0963 light=green
+score t_us=477522632 n=438 fan=id_00 phase=calibrating s=161.7162 light=green
+score t_us=478546310 n=439 fan=id_00 phase=calibrating s=180.5936 light=green
+score t_us=479571022 n=440 fan=id_00 phase=calibrating s=133.5251 light=green
+t=480000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=480595111 n=441 fan=id_00 phase=calibrating s=102.1613 light=green
+score t_us=481618761 n=442 fan=id_00 phase=calibrating s=130.3712 light=green
+score t_us=482642404 n=443 fan=id_00 phase=calibrating s=156.5346 light=green
+score t_us=483667118 n=444 fan=id_00 phase=calibrating s=137.4073 light=green
+score t_us=484690803 n=445 fan=id_00 phase=calibrating s=133.8093 light=green
+t=485000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=485714934 n=446 fan=id_00 phase=calibrating s=139.3352 light=green
+score t_us=486738621 n=447 fan=id_00 phase=calibrating s=156.9237 light=green
+score t_us=487762307 n=448 fan=id_00 phase=calibrating s=163.6738 light=green
+score t_us=488787063 n=449 fan=id_00 phase=calibrating s=148.9724 light=green
+score t_us=489810750 n=450 fan=id_00 phase=calibrating s=127.7840 light=green
+t=490000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=490834785 n=451 fan=id_00 phase=calibrating s=139.0039 light=green
+score t_us=491858493 n=452 fan=id_00 phase=calibrating s=127.9981 light=green
+score t_us=492882183 n=453 fan=id_00 phase=calibrating s=130.5053 light=green
+score t_us=493906851 n=454 fan=id_00 phase=calibrating s=136.6876 light=green
+score t_us=494930608 n=455 fan=id_00 phase=calibrating s=131.4037 light=green
+t=495000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=495954639 n=456 fan=id_00 phase=calibrating s=112.7852 light=green
+score t_us=496978275 n=457 fan=id_00 phase=calibrating s=116.3774 light=green
+score t_us=498003013 n=458 fan=id_00 phase=calibrating s=128.3409 light=green
+score t_us=499026684 n=459 fan=id_00 phase=calibrating s=160.6516 light=green
+t=500000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=500050719 n=460 fan=id_00 phase=calibrating s=168.9949 light=green
+score t_us=501074448 n=461 fan=id_00 phase=calibrating s=134.7863 light=green
+score t_us=502099157 n=462 fan=id_00 phase=calibrating s=146.4412 light=green
+score t_us=503122819 n=463 fan=id_00 phase=calibrating s=138.4580 light=green
+score t_us=504146514 n=464 fan=id_00 phase=calibrating s=123.9261 light=green
+t=505000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=505170600 n=465 fan=id_00 phase=calibrating s=148.2158 light=green
+score t_us=506194283 n=466 fan=id_00 phase=calibrating s=138.5820 light=green
+score t_us=507218962 n=467 fan=id_00 phase=calibrating s=106.0620 light=green
+score t_us=508242691 n=468 fan=id_00 phase=calibrating s=137.6256 light=green
+score t_us=509266359 n=469 fan=id_00 phase=calibrating s=135.7102 light=green
+t=510000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=510290417 n=470 fan=id_00 phase=calibrating s=120.3463 light=green
+score t_us=511315151 n=471 fan=id_00 phase=calibrating s=146.4008 light=green
+score t_us=512338830 n=472 fan=id_00 phase=calibrating s=166.8615 light=green
+score t_us=513362443 n=473 fan=id_00 phase=calibrating s=144.9985 light=green
+score t_us=514387099 n=474 fan=id_00 phase=calibrating s=165.7628 light=green
+t=515000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=515410195 n=475 fan=id_00 phase=calibrating s=195.0492 light=green
+score t_us=516434900 n=476 fan=id_00 phase=calibrating s=174.9998 light=green
+score t_us=517458645 n=477 fan=id_00 phase=calibrating s=168.4291 light=green
+score t_us=518482283 n=478 fan=id_00 phase=calibrating s=147.1053 light=green
+score t_us=519507012 n=479 fan=id_00 phase=calibrating s=131.5679 light=green
+t=520000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=520531139 n=480 fan=id_00 phase=calibrating s=141.7624 light=green
+score t_us=521554856 n=481 fan=id_00 phase=calibrating s=182.8134 light=green
+score t_us=522578467 n=482 fan=id_00 phase=calibrating s=207.3981 light=green
+score t_us=523602171 n=483 fan=id_00 phase=calibrating s=163.5499 light=green
+score t_us=524626838 n=484 fan=id_00 phase=calibrating s=213.4847 light=green
+t=525000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=525650902 n=485 fan=id_00 phase=calibrating s=208.9285 light=green
+score t_us=526674569 n=486 fan=id_00 phase=calibrating s=173.0556 light=green
+score t_us=527698314 n=487 fan=id_00 phase=calibrating s=176.8350 light=green
+score t_us=528722927 n=488 fan=id_00 phase=calibrating s=137.3570 light=green
+score t_us=529746511 n=489 fan=id_00 phase=calibrating s=143.1497 light=green
+t=530000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=530770553 n=490 fan=id_00 phase=calibrating s=145.7186 light=green
+score t_us=531794210 n=491 fan=id_00 phase=calibrating s=131.0367 light=green
+score t_us=532818853 n=492 fan=id_00 phase=calibrating s=146.6860 light=green
+score t_us=533842514 n=493 fan=id_00 phase=calibrating s=130.2028 light=green
+score t_us=534866187 n=494 fan=id_00 phase=calibrating s=146.2008 light=green
+t=535000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=535890203 n=495 fan=id_00 phase=calibrating s=123.1883 light=green
+score t_us=536914906 n=496 fan=id_00 phase=calibrating s=105.9494 light=green
+score t_us=537938578 n=497 fan=id_00 phase=calibrating s=133.3699 light=green
+score t_us=538962220 n=498 fan=id_00 phase=calibrating s=156.3972 light=green
+score t_us=539986837 n=499 fan=id_00 phase=calibrating s=173.3967 light=green
+t=540000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=541010629 n=500 fan=id_00 phase=calibrating s=149.5802 light=green
+score t_us=542034342 n=501 fan=id_00 phase=calibrating s=156.9797 light=green
+score t_us=543059036 n=502 fan=id_00 phase=calibrating s=141.0909 light=green
+score t_us=544082688 n=503 fan=id_00 phase=calibrating s=116.3794 light=green
+t=545000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=545106850 n=504 fan=id_00 phase=calibrating s=108.2147 light=green
+score t_us=546130567 n=505 fan=id_00 phase=calibrating s=134.6561 light=green
+score t_us=547154272 n=506 fan=id_00 phase=calibrating s=152.0652 light=green
+score t_us=548178953 n=507 fan=id_00 phase=calibrating s=171.1014 light=green
+score t_us=549202587 n=508 fan=id_00 phase=calibrating s=203.2047 light=green
+t=550000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=550226684 n=509 fan=id_00 phase=calibrating s=202.4432 light=green
+score t_us=551250377 n=510 fan=id_00 phase=calibrating s=122.1865 light=green
+score t_us=552275083 n=511 fan=id_00 phase=calibrating s=130.3204 light=green
+score t_us=553298765 n=512 fan=id_00 phase=calibrating s=125.3355 light=green
+score t_us=554322490 n=513 fan=id_00 phase=calibrating s=135.3150 light=green
+t=555000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=555346542 n=514 fan=id_00 phase=calibrating s=154.6813 light=green
+score t_us=556371157 n=515 fan=id_00 phase=calibrating s=162.4507 light=green
+score t_us=557394776 n=516 fan=id_00 phase=calibrating s=175.0226 light=green
+score t_us=558418482 n=517 fan=id_00 phase=calibrating s=156.8299 light=green
+score t_us=559443180 n=518 fan=id_00 phase=calibrating s=163.1423 light=green
+t=560000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=560466208 n=519 fan=id_00 phase=calibrating s=203.2549 light=green
+score t_us=561490879 n=520 fan=id_00 phase=calibrating s=206.8721 light=green
+score t_us=562514569 n=521 fan=id_00 phase=calibrating s=167.5738 light=green
+score t_us=563538221 n=522 fan=id_00 phase=calibrating s=149.4615 light=green
+score t_us=564562930 n=523 fan=id_00 phase=calibrating s=158.7897 light=green
+t=565000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=565586980 n=524 fan=id_00 phase=calibrating s=169.8409 light=green
+score t_us=566610649 n=525 fan=id_00 phase=calibrating s=185.2028 light=green
+score t_us=567634302 n=526 fan=id_00 phase=calibrating s=157.5203 light=green
+score t_us=568658934 n=527 fan=id_00 phase=calibrating s=161.1783 light=green
+score t_us=569682635 n=528 fan=id_00 phase=calibrating s=198.3817 light=green
+t=570000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=570706738 n=529 fan=id_00 phase=calibrating s=153.5769 light=green
+score t_us=571730401 n=530 fan=id_00 phase=calibrating s=165.3656 light=green
+score t_us=572755080 n=531 fan=id_00 phase=calibrating s=187.4417 light=green
+score t_us=573778780 n=532 fan=id_00 phase=calibrating s=179.4678 light=green
+score t_us=574802538 n=533 fan=id_00 phase=calibrating s=159.6123 light=green
+t=575000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=575826708 n=534 fan=id_00 phase=calibrating s=167.0019 light=green
+score t_us=576850410 n=535 fan=id_00 phase=calibrating s=183.1729 light=green
+score t_us=577875081 n=536 fan=id_00 phase=calibrating s=192.3511 light=green
+score t_us=578898687 n=537 fan=id_00 phase=calibrating s=175.2896 light=green
+score t_us=579922325 n=538 fan=id_00 phase=calibrating s=147.4508 light=green
+t=580000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=580946405 n=539 fan=id_00 phase=calibrating s=146.0467 light=green
+score t_us=581971060 n=540 fan=id_00 phase=calibrating s=166.9438 light=green
+score t_us=582994704 n=541 fan=id_00 phase=calibrating s=139.5909 light=green
+score t_us=584018333 n=542 fan=id_00 phase=calibrating s=148.7322 light=green
+t=585000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=585042308 n=543 fan=id_00 phase=calibrating s=173.3397 light=green
+score t_us=586066940 n=544 fan=id_00 phase=calibrating s=216.4789 light=green
+score t_us=587090728 n=545 fan=id_00 phase=calibrating s=201.4990 light=green
+score t_us=588114376 n=546 fan=id_00 phase=calibrating s=148.2128 light=green
+score t_us=589139021 n=547 fan=id_00 phase=calibrating s=131.1411 light=green
+t=590000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=590163038 n=548 fan=id_00 phase=calibrating s=175.5703 light=green
+score t_us=591186721 n=549 fan=id_00 phase=calibrating s=190.4376 light=green
+score t_us=592210435 n=550 fan=id_00 phase=calibrating s=171.9540 light=green
+score t_us=593235104 n=551 fan=id_00 phase=calibrating s=141.9505 light=green
+score t_us=594258797 n=552 fan=id_00 phase=calibrating s=152.1812 light=green
+t=595000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=595282888 n=553 fan=id_00 phase=calibrating s=221.0619 light=green
+score t_us=596306545 n=554 fan=id_00 phase=calibrating s=197.0679 light=green
+score t_us=597330223 n=555 fan=id_00 phase=calibrating s=159.2982 light=green
+score t_us=598354910 n=556 fan=id_00 phase=calibrating s=198.2776 light=green
+score t_us=599378637 n=557 fan=id_00 phase=calibrating s=226.0206 light=green
+t=600000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=600402720 n=558 fan=id_00 phase=calibrating s=209.9651 light=green
+score t_us=601426374 n=559 fan=id_00 phase=calibrating s=213.4461 light=green
+score t_us=602450984 n=560 fan=id_00 phase=calibrating s=202.2672 light=green
+score t_us=603474599 n=561 fan=id_00 phase=calibrating s=167.8847 light=green
+score t_us=604498306 n=562 fan=id_00 phase=calibrating s=181.0332 light=green
+t=605000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=605522403 n=563 fan=id_00 phase=calibrating s=146.8130 light=green
+score t_us=606547125 n=564 fan=id_00 phase=calibrating s=145.6120 light=green
+score t_us=607570787 n=565 fan=id_00 phase=calibrating s=184.8139 light=green
+score t_us=608594411 n=566 fan=id_00 phase=calibrating s=197.5624 light=green
+score t_us=609619088 n=567 fan=id_00 phase=calibrating s=193.5661 light=green
+t=610000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=610643117 n=568 fan=id_00 phase=calibrating s=252.1593 light=green
+score t_us=611666779 n=569 fan=id_00 phase=calibrating s=248.9072 light=green
+score t_us=612690429 n=570 fan=id_00 phase=calibrating s=194.0440 light=green
+score t_us=613715114 n=571 fan=id_00 phase=calibrating s=194.0745 light=green
+score t_us=614738794 n=572 fan=id_00 phase=calibrating s=214.4757 light=green
+t=615000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=615762886 n=573 fan=id_00 phase=calibrating s=218.7817 light=green
+score t_us=616786545 n=574 fan=id_00 phase=calibrating s=210.5809 light=green
+score t_us=617810177 n=575 fan=id_00 phase=calibrating s=186.3066 light=green
+score t_us=618834809 n=576 fan=id_00 phase=calibrating s=207.4797 light=green
+score t_us=619858468 n=577 fan=id_00 phase=calibrating s=257.1793 light=green
+t=620000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=620882530 n=578 fan=id_00 phase=calibrating s=221.8136 light=green
+score t_us=621906187 n=579 fan=id_00 phase=calibrating s=153.5092 light=green
+score t_us=622930947 n=580 fan=id_00 phase=calibrating s=143.3194 light=green
+score t_us=623954673 n=581 fan=id_00 phase=calibrating s=152.1212 light=green
+score t_us=624978292 n=582 fan=id_00 phase=calibrating s=139.7851 light=green
+t=625000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=calibrating
+score t_us=626003100 n=583 fan=id_00 phase=calibrating s=135.2726 light=green
+score t_us=627026724 n=584 fan=id_00 phase=watching s=162.7892 light=green
+limits t_us=627026724 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+# pc_s=604.2 trial 1 of 10
+# pc_s=604.2 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=627040765 t_set_us=627040804 t_pin_us=627040847 pin=1 duty=100 light=green speed=100 want_on=1 kick=0 watch=id_00 phase=watching
+detector watch=id_00 phase=watching light=green trip=none windows=584 calib=584/584 restarts=0 say_dropped=7
+limits t_us=627040765 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=604.2 sent: fan off
+ack cmd="fan off" result=ok t_rx_us=627051643 t_set_us=627051673 t_pin_us=627051675 pin=0 duty=0 light=green speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=604.2 sent: fan speed 100
+ack cmd="fan speed 100" result=ok t_rx_us=627055980 t_set_us=627056006 t_pin_us=627056008 pin=0 duty=0 light=green speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=604.2 sent: fan on
+ack cmd="fan on" result=ok t_rx_us=627060373 t_set_us=627060386 t_pin_us=627060429 pin=1 duty=100 light=green speed=100 want_on=1 kick=0 watch=id_00 phase=holdoff
+t=630000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=holdoff
+score t_us=634141238 n=585 fan=id_00 phase=watching s=147.4338 light=green
+t=635000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=635165292 n=586 fan=id_00 phase=watching s=165.5463 light=green
+score t_us=636188915 n=587 fan=id_00 phase=watching s=257.8992 light=green
+score t_us=637212663 n=588 fan=id_00 phase=watching s=219.7081 light=green
+score t_us=638236372 n=589 fan=id_00 phase=watching s=135.1410 light=green
+score t_us=639260979 n=590 fan=id_00 phase=watching s=170.2086 light=green
+t=640000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=640285047 n=591 fan=id_00 phase=watching s=175.9045 light=green
+score t_us=641308735 n=592 fan=id_00 phase=watching s=179.8227 light=green
+score t_us=642332366 n=593 fan=id_00 phase=watching s=175.3297 light=green
+score t_us=643357066 n=594 fan=id_00 phase=watching s=181.1347 light=green
+score t_us=644380680 n=595 fan=id_00 phase=watching s=221.2948 light=green
+t=645000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=645404669 n=596 fan=id_00 phase=watching s=225.9566 light=green
+score t_us=646428349 n=597 fan=id_00 phase=watching s=211.1713 light=green
+score t_us=647453023 n=598 fan=id_00 phase=watching s=150.1718 light=green
+score t_us=648476714 n=599 fan=id_00 phase=watching s=135.6966 light=green
+score t_us=649500335 n=600 fan=id_00 phase=watching s=140.5380 light=green
+t=650000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=650524438 n=601 fan=id_00 phase=watching s=167.1811 light=green
+score t_us=651549131 n=602 fan=id_00 phase=watching s=191.4832 light=green
+score t_us=652572789 n=603 fan=id_00 phase=watching s=152.0804 light=green
+score t_us=653596428 n=604 fan=id_00 phase=watching s=163.7933 light=green
+score t_us=654621079 n=605 fan=id_00 phase=watching s=194.1235 light=green
+t=655000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=655645142 n=606 fan=id_00 phase=watching s=168.4494 light=green
+score t_us=656668864 n=607 fan=id_00 phase=watching s=169.5722 light=green
+score t_us=657692515 n=608 fan=id_00 phase=watching s=158.1007 light=green
+score t_us=658717164 n=609 fan=id_00 phase=watching s=123.4662 light=green
+score t_us=659740850 n=610 fan=id_00 phase=watching s=139.8425 light=green
+t=660000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=660764932 n=611 fan=id_00 phase=watching s=150.7522 light=green
+score t_us=661788608 n=612 fan=id_00 phase=watching s=152.3806 light=green
+score t_us=662812295 n=613 fan=id_00 phase=watching s=132.7101 light=green
+score t_us=663837000 n=614 fan=id_00 phase=watching s=141.1188 light=green
+# pc_s=641.5 fault start
+# pc_s=641.5 sent: fan speed 85
+ack cmd="fan speed 85" result=ok t_rx_us=664273471 t_set_us=664273528 t_pin_us=-1 pin=-1 duty=85 light=green speed=85 want_on=1 kick=0 watch=id_00 phase=watching
+score t_us=664860379 n=615 fan=id_00 phase=watching s=154.0356 light=green
+t=665000 ms alive build=7670489 light=green fan duty=85 watch=id_00 phase=watching
+score t_us=665884445 n=616 fan=id_00 phase=watching s=228.9312 light=green
+score t_us=666909162 n=617 fan=id_00 phase=watching s=282.4769 light=green
+score t_us=667932843 n=618 fan=id_00 phase=watching s=289.9424 light=yellow
+light t_us=667932843 light=yellow trip=none reset=0
+score t_us=668956615 n=619 fan=id_00 phase=watching s=277.3500 light=yellow
+score t_us=669980303 n=620 fan=id_00 phase=watching s=293.1983 light=yellow
+t=670000 ms alive build=7670489 light=yellow fan duty=85 watch=id_00 phase=watching
+score t_us=671005119 n=621 fan=id_00 phase=watching s=367.1727 light=yellow
+score t_us=672028793 n=622 fan=id_00 phase=idle s=287.8485 light=red
+trip t_us=672028793 reason=score fan=id_00 n=622 s=287.8485
+light t_us=672028793 light=red trip=score reset=0
+fan update t_set_us=672037719 t_pin_us=672037747 pin=0 duty=0 light=red kick=0 trip=score
+# pc_s=649.2 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=672041847 t_set_us=672041886 t_pin_us=672041889 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=622 calib=584/584 restarts=0 say_dropped=7
+limits t_us=672041847 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=649.2 trial 2 of 10
+# pc_s=649.2 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=672048696 t_set_us=672048714 t_pin_us=672048716 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=622 calib=584/584 restarts=0 say_dropped=7
+limits t_us=672048696 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=649.2 sent: fan off
+ack cmd="fan off" result=ok t_rx_us=672056303 t_set_us=672056324 t_pin_us=672056327 pin=0 duty=0 light=red speed=85 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=649.2 sent: fan speed 100
+ack cmd="fan speed 100" result=ok t_rx_us=672058575 t_set_us=672058601 t_pin_us=672058604 pin=0 duty=0 light=red speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=649.2 asked: press the button to clear red
+t=675000 ms alive build=7670489 light=red fan duty=0 watch=id_00 phase=idle
+light t_us=676332845 light=green trip=none reset=1
+# pc_s=653.5 sent: fan on
+ack cmd="fan on" result=ok t_rx_us=676336015 t_set_us=676336030 t_pin_us=676336072 pin=1 duty=100 light=green speed=100 want_on=1 kick=0 watch=id_00 phase=holdoff
+t=680000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=holdoff
+score t_us=683415936 n=623 fan=id_00 phase=watching s=177.7673 light=green
+score t_us=684440648 n=624 fan=id_00 phase=watching s=142.9108 light=green
+t=685000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=685464702 n=625 fan=id_00 phase=watching s=177.6469 light=green
+score t_us=686488403 n=626 fan=id_00 phase=watching s=182.8983 light=green
+score t_us=687512033 n=627 fan=id_00 phase=watching s=172.3631 light=green
+score t_us=688536695 n=628 fan=id_00 phase=watching s=180.9567 light=green
+score t_us=689560348 n=629 fan=id_00 phase=watching s=186.5023 light=green
+t=690000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=690584369 n=630 fan=id_00 phase=watching s=184.3963 light=green
+score t_us=691608105 n=631 fan=id_00 phase=watching s=173.6433 light=green
+score t_us=692632756 n=632 fan=id_00 phase=watching s=188.7954 light=green
+score t_us=693656350 n=633 fan=id_00 phase=watching s=197.2303 light=green
+score t_us=694680021 n=634 fan=id_00 phase=watching s=159.3499 light=green
+t=695000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=695704087 n=635 fan=id_00 phase=watching s=173.2099 light=green
+score t_us=696728763 n=636 fan=id_00 phase=watching s=165.9547 light=green
+score t_us=697752426 n=637 fan=id_00 phase=watching s=142.3432 light=green
+score t_us=698776089 n=638 fan=id_00 phase=watching s=149.7192 light=green
+score t_us=699800763 n=639 fan=id_00 phase=watching s=149.5525 light=green
+t=700000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=700824822 n=640 fan=id_00 phase=watching s=162.5257 light=green
+score t_us=701848476 n=641 fan=id_00 phase=watching s=196.0530 light=green
+score t_us=702872137 n=642 fan=id_00 phase=watching s=183.3821 light=green
+score t_us=703896796 n=643 fan=id_00 phase=watching s=150.0316 light=green
+score t_us=704920501 n=644 fan=id_00 phase=watching s=123.9716 light=green
+t=705000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=705944561 n=645 fan=id_00 phase=watching s=140.1729 light=green
+score t_us=706968197 n=646 fan=id_00 phase=watching s=150.6101 light=green
+score t_us=707992904 n=647 fan=id_00 phase=watching s=179.1830 light=green
+score t_us=709016563 n=648 fan=id_00 phase=watching s=198.7554 light=green
+t=710000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=710040534 n=649 fan=id_00 phase=watching s=191.2606 light=green
+score t_us=711064234 n=650 fan=id_00 phase=watching s=136.5988 light=green
+score t_us=712088920 n=651 fan=id_00 phase=watching s=122.6021 light=green
+score t_us=713112585 n=652 fan=id_00 phase=watching s=147.4798 light=green
+# pc_s=690.7 fault start
+# pc_s=690.7 sent: fan speed 85
+ack cmd="fan speed 85" result=ok t_rx_us=713547918 t_set_us=713547975 t_pin_us=-1 pin=-1 duty=85 light=green speed=85 want_on=1 kick=0 watch=id_00 phase=watching
+score t_us=714135932 n=653 fan=id_00 phase=watching s=181.0493 light=green
+t=715000 ms alive build=7670489 light=green fan duty=85 watch=id_00 phase=watching
+score t_us=715159958 n=654 fan=id_00 phase=watching s=231.9551 light=green
+score t_us=716184615 n=655 fan=id_00 phase=watching s=321.9615 light=green
+score t_us=717208287 n=656 fan=id_00 phase=watching s=366.2001 light=yellow
+light t_us=717208287 light=yellow trip=none reset=0
+score t_us=718232066 n=657 fan=id_00 phase=idle s=386.2181 light=red
+trip t_us=718232066 reason=score fan=id_00 n=657 s=386.2181
+light t_us=718232066 light=red trip=score reset=0
+fan update t_set_us=718240991 t_pin_us=718240993 pin=0 duty=0 light=red kick=0 trip=score
+# pc_s=695.4 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=718248119 t_set_us=718248158 t_pin_us=718248161 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=657 calib=584/584 restarts=0 say_dropped=7
+limits t_us=718248119 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=695.5 trial 3 of 10
+# pc_s=695.5 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=718261999 t_set_us=718262018 t_pin_us=718262021 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=657 calib=584/584 restarts=0 say_dropped=7
+limits t_us=718261999 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=695.5 sent: fan off
+ack cmd="fan off" result=ok t_rx_us=718274807 t_set_us=718274826 t_pin_us=718274829 pin=0 duty=0 light=red speed=85 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=695.5 sent: fan speed 100
+ack cmd="fan speed 100" result=ok t_rx_us=718282124 t_set_us=718282152 t_pin_us=718282154 pin=0 duty=0 light=red speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=695.5 asked: press the button to clear red
+t=720000 ms alive build=7670489 light=red fan duty=0 watch=id_00 phase=idle
+light t_us=721657110 light=green trip=none reset=1
+# pc_s=698.8 sent: fan on
+ack cmd="fan on" result=ok t_rx_us=721658273 t_set_us=721658289 t_pin_us=721658332 pin=1 duty=100 light=green speed=100 want_on=1 kick=0 watch=id_00 phase=holdoff
+t=725000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=holdoff
+score t_us=728738266 n=658 fan=id_00 phase=watching s=194.9756 light=green
+score t_us=729762890 n=659 fan=id_00 phase=watching s=203.4950 light=green
+t=730000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=730786983 n=660 fan=id_00 phase=watching s=184.6645 light=green
+score t_us=731810602 n=661 fan=id_00 phase=watching s=162.4228 light=green
+score t_us=732835180 n=662 fan=id_00 phase=watching s=184.8777 light=green
+score t_us=733858853 n=663 fan=id_00 phase=watching s=190.3326 light=green
+score t_us=734882561 n=664 fan=id_00 phase=watching s=182.7853 light=green
+t=735000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=735906638 n=665 fan=id_00 phase=watching s=259.1268 light=green
+score t_us=736930296 n=666 fan=id_00 phase=watching s=222.6884 light=green
+score t_us=737954924 n=667 fan=id_00 phase=watching s=173.4486 light=green
+score t_us=738978610 n=668 fan=id_00 phase=watching s=207.6839 light=green
+t=740000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=740002533 n=669 fan=id_00 phase=watching s=168.6608 light=green
+score t_us=741026284 n=670 fan=id_00 phase=watching s=105.1430 light=green
+score t_us=742050946 n=671 fan=id_00 phase=watching s=128.8200 light=green
+score t_us=743074595 n=672 fan=id_00 phase=watching s=163.3763 light=green
+score t_us=744098174 n=673 fan=id_00 phase=watching s=153.2002 light=green
+t=745000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=745123171 n=674 fan=id_00 phase=watching s=194.0634 light=green
+score t_us=746146830 n=675 fan=id_00 phase=watching s=213.2628 light=green
+score t_us=747170443 n=676 fan=id_00 phase=watching s=265.7168 light=green
+score t_us=748195137 n=677 fan=id_00 phase=watching s=322.9216 light=yellow
+light t_us=748195137 light=yellow trip=none reset=0
+score t_us=749218913 n=678 fan=id_00 phase=watching s=191.2038 light=yellow
+t=750000 ms alive build=7670489 light=yellow fan duty=100 watch=id_00 phase=watching
+score t_us=750242980 n=679 fan=id_00 phase=watching s=175.0394 light=yellow
+score t_us=751266587 n=680 fan=id_00 phase=watching s=206.6720 light=green
+light t_us=751266587 light=green trip=none reset=0
+score t_us=752290383 n=681 fan=id_00 phase=watching s=209.1621 light=green
+score t_us=753315023 n=682 fan=id_00 phase=watching s=203.0208 light=green
+score t_us=754338657 n=683 fan=id_00 phase=watching s=233.3223 light=green
+t=755000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=755362737 n=684 fan=id_00 phase=watching s=245.3475 light=green
+score t_us=756386418 n=685 fan=id_00 phase=watching s=207.4524 light=green
+score t_us=757411033 n=686 fan=id_00 phase=watching s=172.4442 light=green
+score t_us=758434717 n=687 fan=id_00 phase=watching s=158.2107 light=green
+# pc_s=736.0 fault start
+# pc_s=736.0 sent: fan speed 85
+ack cmd="fan speed 85" result=ok t_rx_us=758852770 t_set_us=758852827 t_pin_us=-1 pin=-1 duty=85 light=green speed=85 want_on=1 kick=0 watch=id_00 phase=watching
+score t_us=759458224 n=688 fan=id_00 phase=watching s=162.3755 light=green
+t=760000 ms alive build=7670489 light=green fan duty=85 watch=id_00 phase=watching
+score t_us=760482233 n=689 fan=id_00 phase=watching s=215.8514 light=green
+score t_us=761506938 n=690 fan=id_00 phase=watching s=253.4398 light=green
+score t_us=762530560 n=691 fan=id_00 phase=watching s=243.4951 light=yellow
+light t_us=762530560 light=yellow trip=none reset=0
+score t_us=763554354 n=692 fan=id_00 phase=watching s=264.4963 light=yellow
+score t_us=764579060 n=693 fan=id_00 phase=watching s=279.8363 light=yellow
+t=765000 ms alive build=7670489 light=yellow fan duty=85 watch=id_00 phase=watching
+score t_us=765603114 n=694 fan=id_00 phase=watching s=326.5070 light=yellow
+score t_us=766626809 n=695 fan=id_00 phase=idle s=360.0810 light=red
+trip t_us=766626809 reason=score fan=id_00 n=695 s=360.0810
+light t_us=766626809 light=red trip=score reset=0
+fan update t_set_us=766635735 t_pin_us=766635747 pin=0 duty=0 light=red kick=0 trip=score
+# pc_s=743.8 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=766640873 t_set_us=766640913 t_pin_us=766640915 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=695 calib=584/584 restarts=0 say_dropped=7
+limits t_us=766640873 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=743.8 trial 4 of 10
+# pc_s=743.8 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=766652668 t_set_us=766652690 t_pin_us=766652692 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=695 calib=584/584 restarts=0 say_dropped=7
+limits t_us=766652668 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=743.8 sent: fan off
+ack cmd="fan off" result=ok t_rx_us=766663446 t_set_us=766663467 t_pin_us=766663470 pin=0 duty=0 light=red speed=85 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=743.9 sent: fan speed 100
+ack cmd="fan speed 100" result=ok t_rx_us=766665729 t_set_us=766665755 t_pin_us=766665757 pin=0 duty=0 light=red speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=743.9 asked: press the button to clear red
+light t_us=769424763 light=green trip=none reset=1
+# pc_s=746.6 sent: fan on
+ack cmd="fan on" result=ok t_rx_us=769427038 t_set_us=769427053 t_pin_us=769427096 pin=1 duty=100 light=green speed=100 want_on=1 kick=0 watch=id_00 phase=holdoff
+t=770000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=holdoff
+t=775000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=776507308 n=696 fan=id_00 phase=watching s=143.7596 light=green
+score t_us=777530990 n=697 fan=id_00 phase=watching s=124.1303 light=green
+score t_us=778555644 n=698 fan=id_00 phase=watching s=146.9499 light=green
+score t_us=779579296 n=699 fan=id_00 phase=watching s=167.1105 light=green
+t=780000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=780603364 n=700 fan=id_00 phase=watching s=199.0840 light=green
+score t_us=781626990 n=701 fan=id_00 phase=watching s=203.9630 light=green
+score t_us=782651677 n=702 fan=id_00 phase=watching s=197.1354 light=green
+score t_us=783675414 n=703 fan=id_00 phase=watching s=196.8337 light=green
+score t_us=784699034 n=704 fan=id_00 phase=watching s=208.5527 light=green
+t=785000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=785723093 n=705 fan=id_00 phase=watching s=188.0644 light=green
+score t_us=786747780 n=706 fan=id_00 phase=watching s=153.5335 light=green
+score t_us=787771394 n=707 fan=id_00 phase=watching s=140.8774 light=green
+score t_us=788795055 n=708 fan=id_00 phase=watching s=175.1342 light=green
+score t_us=789819738 n=709 fan=id_00 phase=watching s=194.7375 light=green
+t=790000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=790843870 n=710 fan=id_00 phase=watching s=162.0409 light=green
+score t_us=791867623 n=711 fan=id_00 phase=watching s=158.3116 light=green
+score t_us=792891294 n=712 fan=id_00 phase=watching s=176.6384 light=green
+score t_us=793915969 n=713 fan=id_00 phase=watching s=227.2696 light=green
+score t_us=794939656 n=714 fan=id_00 phase=watching s=268.3108 light=green
+t=795000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=795963641 n=715 fan=id_00 phase=watching s=240.1171 light=green
+score t_us=796987307 n=716 fan=id_00 phase=watching s=179.7491 light=green
+score t_us=798010987 n=717 fan=id_00 phase=watching s=177.9773 light=green
+score t_us=799035664 n=718 fan=id_00 phase=watching s=198.0414 light=green
+t=800000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=800059683 n=719 fan=id_00 phase=watching s=161.2231 light=green
+score t_us=801083458 n=720 fan=id_00 phase=watching s=144.1268 light=green
+score t_us=802107182 n=721 fan=id_00 phase=watching s=144.8558 light=green
+score t_us=803131789 n=722 fan=id_00 phase=watching s=172.2559 light=green
+score t_us=804155472 n=723 fan=id_00 phase=watching s=175.3629 light=green
+t=805000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=805179516 n=724 fan=id_00 phase=watching s=186.6399 light=green
+score t_us=806203145 n=725 fan=id_00 phase=watching s=195.4211 light=green
+# pc_s=783.8 fault start
+# pc_s=783.8 sent: fan speed 85
+ack cmd="fan speed 85" result=ok t_rx_us=806616554 t_set_us=806616611 t_pin_us=-1 pin=-1 duty=85 light=green speed=85 want_on=1 kick=0 watch=id_00 phase=watching
+score t_us=807227550 n=726 fan=id_00 phase=watching s=231.8439 light=green
+score t_us=808251306 n=727 fan=id_00 phase=watching s=291.1359 light=green
+score t_us=809275985 n=728 fan=id_00 phase=watching s=344.4543 light=yellow
+light t_us=809275985 light=yellow trip=none reset=0
+t=810000 ms alive build=7670489 light=yellow fan duty=85 watch=id_00 phase=watching
+score t_us=810299205 n=729 fan=id_00 phase=idle s=381.6601 light=red
+trip t_us=810299205 reason=score fan=id_00 n=729 s=381.6601
+light t_us=810299205 light=red trip=score reset=0
+fan update t_set_us=810308152 t_pin_us=810308154 pin=0 duty=0 light=red kick=0 trip=score
+# pc_s=787.5 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=810314256 t_set_us=810314297 t_pin_us=810314299 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=729 calib=584/584 restarts=0 say_dropped=7
+limits t_us=810314256 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=787.5 trial 5 of 10
+# pc_s=787.5 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=810324163 t_set_us=810324185 t_pin_us=810324187 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=729 calib=584/584 restarts=0 say_dropped=7
+limits t_us=810324163 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=787.5 sent: fan off
+ack cmd="fan off" result=ok t_rx_us=810334834 t_set_us=810334854 t_pin_us=810334856 pin=0 duty=0 light=red speed=85 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=787.5 sent: fan speed 100
+ack cmd="fan speed 100" result=ok t_rx_us=810337220 t_set_us=810337247 t_pin_us=810337250 pin=0 duty=0 light=red speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=787.5 asked: press the button to clear red
+light t_us=812457074 light=green trip=none reset=1
+# pc_s=789.6 sent: fan on
+ack cmd="fan on" result=ok t_rx_us=812459240 t_set_us=812459256 t_pin_us=812459298 pin=1 duty=100 light=green speed=100 want_on=1 kick=0 watch=id_00 phase=holdoff
+t=815000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=holdoff
+score t_us=819539267 n=730 fan=id_00 phase=watching s=181.2623 light=green
+t=820000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=820563338 n=731 fan=id_00 phase=watching s=185.9825 light=green
+score t_us=821588008 n=732 fan=id_00 phase=watching s=172.5001 light=green
+score t_us=822611614 n=733 fan=id_00 phase=watching s=146.0974 light=green
+score t_us=823635300 n=734 fan=id_00 phase=watching s=146.2365 light=green
+score t_us=824659940 n=735 fan=id_00 phase=watching s=151.4224 light=green
+t=825000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=825683933 n=736 fan=id_00 phase=watching s=156.6667 light=green
+score t_us=826707569 n=737 fan=id_00 phase=watching s=160.9836 light=green
+score t_us=827731330 n=738 fan=id_00 phase=watching s=154.7837 light=green
+score t_us=828756000 n=739 fan=id_00 phase=watching s=174.3051 light=green
+score t_us=829779635 n=740 fan=id_00 phase=watching s=177.6158 light=green
+t=830000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=830803698 n=741 fan=id_00 phase=watching s=171.0789 light=green
+score t_us=831827339 n=742 fan=id_00 phase=watching s=158.2492 light=green
+score t_us=832851991 n=743 fan=id_00 phase=watching s=143.8115 light=green
+score t_us=833875604 n=744 fan=id_00 phase=watching s=179.0342 light=green
+score t_us=834899314 n=745 fan=id_00 phase=watching s=169.6525 light=green
+t=835000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=835923373 n=746 fan=id_00 phase=watching s=170.5020 light=green
+score t_us=836948101 n=747 fan=id_00 phase=watching s=165.4640 light=green
+score t_us=837971753 n=748 fan=id_00 phase=watching s=154.9328 light=green
+score t_us=838995401 n=749 fan=id_00 phase=watching s=164.9349 light=green
+t=840000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=840019290 n=750 fan=id_00 phase=watching s=201.3366 light=green
+score t_us=841044107 n=751 fan=id_00 phase=watching s=206.2476 light=green
+score t_us=842067713 n=752 fan=id_00 phase=watching s=197.1200 light=green
+score t_us=843091385 n=753 fan=id_00 phase=watching s=162.8829 light=green
+score t_us=844115999 n=754 fan=id_00 phase=watching s=179.1762 light=green
+t=845000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=845140106 n=755 fan=id_00 phase=watching s=170.4644 light=green
+score t_us=846163771 n=756 fan=id_00 phase=watching s=160.3560 light=green
+score t_us=847187354 n=757 fan=id_00 phase=watching s=146.9847 light=green
+score t_us=848212011 n=758 fan=id_00 phase=watching s=175.5926 light=green
+score t_us=849235682 n=759 fan=id_00 phase=watching s=207.3739 light=green
+# pc_s=826.8 fault start
+# pc_s=826.8 sent: fan speed 85
+ack cmd="fan speed 85" result=ok t_rx_us=849659750 t_set_us=849659807 t_pin_us=-1 pin=-1 duty=85 light=green speed=85 want_on=1 kick=0 watch=id_00 phase=watching
+t=850000 ms alive build=7670489 light=green fan duty=85 watch=id_00 phase=watching
+score t_us=850259385 n=760 fan=id_00 phase=watching s=268.3864 light=green
+score t_us=851284063 n=761 fan=id_00 phase=watching s=341.1039 light=yellow
+light t_us=851284063 light=yellow trip=none reset=0
+score t_us=852307874 n=762 fan=id_00 phase=watching s=318.9179 light=yellow
+score t_us=853331491 n=763 fan=id_00 phase=idle s=395.6325 light=red
+trip t_us=853331491 reason=score fan=id_00 n=763 s=395.6325
+light t_us=853331491 light=red trip=score reset=0
+fan update t_set_us=853340421 t_pin_us=853340427 pin=0 duty=0 light=red kick=0 trip=score
+# pc_s=830.5 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=853347544 t_set_us=853347583 t_pin_us=853347586 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=763 calib=584/584 restarts=0 say_dropped=7
+limits t_us=853347544 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=830.5 trial 6 of 10
+# pc_s=830.5 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=853358294 t_set_us=853358311 t_pin_us=853358313 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=763 calib=584/584 restarts=0 say_dropped=7
+limits t_us=853358294 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=830.6 sent: fan off
+ack cmd="fan off" result=ok t_rx_us=853370069 t_set_us=853370091 t_pin_us=853370093 pin=0 duty=0 light=red speed=85 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=830.6 sent: fan speed 100
+ack cmd="fan speed 100" result=ok t_rx_us=853373349 t_set_us=853373376 t_pin_us=853373379 pin=0 duty=0 light=red speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=830.6 asked: press the button to clear red
+t=855000 ms alive build=7670489 light=red fan duty=0 watch=id_00 phase=idle
+light t_us=855009740 light=green trip=none reset=1
+# pc_s=832.2 sent: fan on
+ack cmd="fan on" result=ok t_rx_us=855011903 t_set_us=855011921 t_pin_us=855011964 pin=1 duty=100 light=green speed=100 want_on=1 kick=0 watch=id_00 phase=holdoff
+t=860000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=holdoff
+score t_us=862092758 n=764 fan=id_00 phase=watching s=147.5544 light=green
+score t_us=863116415 n=765 fan=id_00 phase=watching s=144.8462 light=green
+score t_us=864140102 n=766 fan=id_00 phase=watching s=164.7962 light=green
+t=865000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=865164134 n=767 fan=id_00 phase=watching s=192.1208 light=green
+score t_us=866188759 n=768 fan=id_00 phase=watching s=240.2388 light=green
+score t_us=867212467 n=769 fan=id_00 phase=watching s=196.6049 light=green
+score t_us=868236104 n=770 fan=id_00 phase=watching s=181.4845 light=green
+score t_us=869260766 n=771 fan=id_00 phase=watching s=197.5919 light=green
+t=870000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=870284798 n=772 fan=id_00 phase=watching s=147.2170 light=green
+score t_us=871308423 n=773 fan=id_00 phase=watching s=149.5902 light=green
+score t_us=872332097 n=774 fan=id_00 phase=watching s=431.2035 light=green
+score t_us=873356727 n=775 fan=id_00 phase=watching s=441.0052 light=yellow
+light t_us=873356727 light=yellow trip=none reset=0
+score t_us=874380517 n=776 fan=id_00 phase=watching s=194.8247 light=yellow
+t=875000 ms alive build=7670489 light=yellow fan duty=100 watch=id_00 phase=watching
+score t_us=875404614 n=777 fan=id_00 phase=watching s=191.9649 light=yellow
+score t_us=876428255 n=778 fan=id_00 phase=watching s=169.2349 light=green
+light t_us=876428255 light=green trip=none reset=0
+score t_us=877452106 n=779 fan=id_00 phase=watching s=162.0390 light=green
+score t_us=878476719 n=780 fan=id_00 phase=watching s=169.9177 light=green
+score t_us=879500469 n=781 fan=id_00 phase=watching s=172.4769 light=green
+t=880000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=880524514 n=782 fan=id_00 phase=watching s=183.6659 light=green
+score t_us=881548194 n=783 fan=id_00 phase=watching s=167.1822 light=green
+score t_us=882571838 n=784 fan=id_00 phase=watching s=152.6375 light=green
+score t_us=883596493 n=785 fan=id_00 phase=watching s=142.6006 light=green
+score t_us=884620183 n=786 fan=id_00 phase=watching s=159.9707 light=green
+t=885000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=885644254 n=787 fan=id_00 phase=watching s=183.9217 light=green
+score t_us=886667887 n=788 fan=id_00 phase=watching s=176.3999 light=green
+score t_us=887692638 n=789 fan=id_00 phase=watching s=194.3332 light=green
+score t_us=888716256 n=790 fan=id_00 phase=watching s=180.1709 light=green
+score t_us=889739851 n=791 fan=id_00 phase=watching s=158.2753 light=green
+t=890000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=890763834 n=792 fan=id_00 phase=watching s=176.1922 light=green
+score t_us=891788515 n=793 fan=id_00 phase=watching s=189.1600 light=green
+# pc_s=869.4 fault start
+# pc_s=869.4 sent: fan speed 85
+ack cmd="fan speed 85" result=ok t_rx_us=892227022 t_set_us=892227079 t_pin_us=-1 pin=-1 duty=85 light=green speed=85 want_on=1 kick=0 watch=id_00 phase=watching
+score t_us=892811904 n=794 fan=id_00 phase=watching s=167.9324 light=green
+score t_us=893836663 n=795 fan=id_00 phase=watching s=265.1946 light=green
+score t_us=894860343 n=796 fan=id_00 phase=watching s=321.1432 light=yellow
+light t_us=894860343 light=yellow trip=none reset=0
+t=895000 ms alive build=7670489 light=yellow fan duty=85 watch=id_00 phase=watching
+score t_us=895884560 n=797 fan=id_00 phase=watching s=261.6080 light=yellow
+score t_us=896908144 n=798 fan=id_00 phase=watching s=302.9535 light=yellow
+score t_us=897931804 n=799 fan=id_00 phase=watching s=343.6908 light=yellow
+score t_us=898956495 n=800 fan=id_00 phase=idle s=406.3351 light=red
+trip t_us=898956495 reason=score fan=id_00 n=800 s=406.3351
+light t_us=898956495 light=red trip=score reset=0
+fan update t_set_us=898965443 t_pin_us=898965467 pin=0 duty=0 light=red kick=0 trip=score
+# pc_s=876.2 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=898970616 t_set_us=898970655 t_pin_us=898970657 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=800 calib=584/584 restarts=0 say_dropped=7
+limits t_us=898970616 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=876.2 trial 7 of 10
+# pc_s=876.2 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=898978495 t_set_us=898978516 t_pin_us=898978518 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=800 calib=584/584 restarts=0 say_dropped=7
+limits t_us=898978495 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=876.2 sent: fan off
+ack cmd="fan off" result=ok t_rx_us=898989155 t_set_us=898989177 t_pin_us=898989179 pin=0 duty=0 light=red speed=85 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=876.2 sent: fan speed 100
+ack cmd="fan speed 100" result=ok t_rx_us=898992431 t_set_us=898992459 t_pin_us=898992461 pin=0 duty=0 light=red speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=876.2 asked: press the button to clear red
+t=900000 ms alive build=7670489 light=red fan duty=0 watch=id_00 phase=idle
+light t_us=901133813 light=green trip=none reset=1
+# pc_s=878.3 sent: fan on
+ack cmd="fan on" result=ok t_rx_us=901135975 t_set_us=901135991 t_pin_us=901136033 pin=1 duty=100 light=green speed=100 want_on=1 kick=0 watch=id_00 phase=holdoff
+t=905000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=holdoff
+score t_us=908215925 n=801 fan=id_00 phase=watching s=181.2277 light=green
+score t_us=909240577 n=802 fan=id_00 phase=watching s=262.4746 light=green
+t=910000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=910264589 n=803 fan=id_00 phase=watching s=347.8553 light=yellow
+light t_us=910264589 light=yellow trip=none reset=0
+score t_us=911288388 n=804 fan=id_00 phase=watching s=170.3448 light=yellow
+score t_us=912311997 n=805 fan=id_00 phase=watching s=165.9086 light=yellow
+score t_us=913336665 n=806 fan=id_00 phase=watching s=148.8456 light=green
+light t_us=913336665 light=green trip=none reset=0
+score t_us=914360436 n=807 fan=id_00 phase=watching s=139.0735 light=green
+t=915000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=915384473 n=808 fan=id_00 phase=watching s=118.7667 light=green
+score t_us=916408078 n=809 fan=id_00 phase=watching s=166.4673 light=green
+score t_us=917432727 n=810 fan=id_00 phase=watching s=209.9124 light=green
+score t_us=918456458 n=811 fan=id_00 phase=watching s=177.8916 light=green
+score t_us=919480099 n=812 fan=id_00 phase=watching s=164.3688 light=green
+t=920000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=920504139 n=813 fan=id_00 phase=watching s=152.7035 light=green
+score t_us=921528807 n=814 fan=id_00 phase=watching s=128.9766 light=green
+score t_us=922552445 n=815 fan=id_00 phase=watching s=149.3341 light=green
+score t_us=923576091 n=816 fan=id_00 phase=watching s=147.2635 light=green
+score t_us=924600686 n=817 fan=id_00 phase=watching s=148.8185 light=green
+t=925000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=925624753 n=818 fan=id_00 phase=watching s=139.9657 light=green
+score t_us=926648400 n=819 fan=id_00 phase=watching s=132.8685 light=green
+score t_us=927672007 n=820 fan=id_00 phase=watching s=169.0847 light=green
+score t_us=928696647 n=821 fan=id_00 phase=watching s=193.2473 light=green
+score t_us=929720251 n=822 fan=id_00 phase=watching s=167.1546 light=green
+t=930000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=930744310 n=823 fan=id_00 phase=watching s=187.5839 light=green
+score t_us=931768033 n=824 fan=id_00 phase=watching s=197.3465 light=green
+score t_us=932792702 n=825 fan=id_00 phase=watching s=142.7088 light=green
+score t_us=933816364 n=826 fan=id_00 phase=watching s=133.9788 light=green
+score t_us=934840000 n=827 fan=id_00 phase=watching s=185.9493 light=green
+t=935000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=935864033 n=828 fan=id_00 phase=watching s=168.9039 light=green
+score t_us=936888668 n=829 fan=id_00 phase=watching s=127.8669 light=green
+score t_us=937912327 n=830 fan=id_00 phase=watching s=129.4314 light=green
+# pc_s=915.5 fault start
+# pc_s=915.5 sent: fan speed 85
+ack cmd="fan speed 85" result=ok t_rx_us=938341605 t_set_us=938341662 t_pin_us=-1 pin=-1 duty=85 light=green speed=85 want_on=1 kick=0 watch=id_00 phase=watching
+score t_us=938936721 n=831 fan=id_00 phase=watching s=157.6667 light=green
+score t_us=939960334 n=832 fan=id_00 phase=watching s=244.2538 light=green
+t=940000 ms alive build=7670489 light=green fan duty=85 watch=id_00 phase=watching
+score t_us=940984444 n=833 fan=id_00 phase=watching s=369.4482 light=yellow
+light t_us=940984444 light=yellow trip=none reset=0
+score t_us=942008199 n=834 fan=id_00 phase=watching s=350.0977 light=yellow
+score t_us=943032904 n=835 fan=id_00 phase=idle s=350.2946 light=red
+trip t_us=943032904 reason=score fan=id_00 n=835 s=350.2946
+light t_us=943032904 light=red trip=score reset=0
+fan update t_set_us=943041833 t_pin_us=943041836 pin=0 duty=0 light=red kick=0 trip=score
+# pc_s=920.2 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=943045942 t_set_us=943045981 t_pin_us=943045983 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=835 calib=584/584 restarts=0 say_dropped=7
+limits t_us=943045942 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=920.2 trial 8 of 10
+# pc_s=920.2 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=943055668 t_set_us=943055687 t_pin_us=943055689 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=835 calib=584/584 restarts=0 say_dropped=7
+limits t_us=943055668 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=920.2 sent: fan off
+ack cmd="fan off" result=ok t_rx_us=943066413 t_set_us=943066435 t_pin_us=943066437 pin=0 duty=0 light=red speed=85 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=920.2 sent: fan speed 100
+ack cmd="fan speed 100" result=ok t_rx_us=943069710 t_set_us=943069737 t_pin_us=943069740 pin=0 duty=0 light=red speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=920.2 asked: press the button to clear red
+t=945000 ms alive build=7670489 light=red fan duty=0 watch=id_00 phase=idle
+light t_us=945040321 light=green trip=none reset=1
+# pc_s=922.2 sent: fan on
+ack cmd="fan on" result=ok t_rx_us=945041592 t_set_us=945041608 t_pin_us=945041651 pin=1 duty=100 light=green speed=100 want_on=1 kick=0 watch=id_00 phase=holdoff
+t=950000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=holdoff
+score t_us=952121425 n=836 fan=id_00 phase=watching s=191.7486 light=green
+score t_us=953146126 n=837 fan=id_00 phase=watching s=199.3376 light=green
+score t_us=954169770 n=838 fan=id_00 phase=watching s=156.3627 light=green
+t=955000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=955193886 n=839 fan=id_00 phase=watching s=144.7330 light=green
+score t_us=956217566 n=840 fan=id_00 phase=watching s=157.0524 light=green
+score t_us=957242245 n=841 fan=id_00 phase=watching s=160.1934 light=green
+score t_us=958265840 n=842 fan=id_00 phase=watching s=153.8028 light=green
+score t_us=959289523 n=843 fan=id_00 phase=watching s=221.6350 light=green
+t=960000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=960313627 n=844 fan=id_00 phase=watching s=195.5795 light=green
+score t_us=961338327 n=845 fan=id_00 phase=watching s=172.4175 light=green
+score t_us=962361974 n=846 fan=id_00 phase=watching s=151.4265 light=green
+score t_us=963385582 n=847 fan=id_00 phase=watching s=160.9429 light=green
+score t_us=964410267 n=848 fan=id_00 phase=watching s=168.3499 light=green
+t=965000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=965434361 n=849 fan=id_00 phase=watching s=143.8816 light=green
+score t_us=966458005 n=850 fan=id_00 phase=watching s=167.6813 light=green
+score t_us=967481602 n=851 fan=id_00 phase=watching s=180.2770 light=green
+score t_us=968506228 n=852 fan=id_00 phase=watching s=164.5499 light=green
+score t_us=969529958 n=853 fan=id_00 phase=watching s=193.1625 light=green
+t=970000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=970553951 n=854 fan=id_00 phase=watching s=188.8080 light=green
+score t_us=971577649 n=855 fan=id_00 phase=watching s=171.5472 light=green
+score t_us=972602282 n=856 fan=id_00 phase=watching s=147.8985 light=green
+score t_us=973625907 n=857 fan=id_00 phase=watching s=200.4992 light=green
+score t_us=974649612 n=858 fan=id_00 phase=watching s=205.6163 light=green
+t=975000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=975673717 n=859 fan=id_00 phase=watching s=155.5433 light=green
+score t_us=976698359 n=860 fan=id_00 phase=watching s=193.9317 light=green
+score t_us=977722003 n=861 fan=id_00 phase=watching s=168.7983 light=green
+score t_us=978745679 n=862 fan=id_00 phase=watching s=113.8189 light=green
+score t_us=979770344 n=863 fan=id_00 phase=watching s=152.3354 light=green
+t=980000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=watching
+score t_us=980793409 n=864 fan=id_00 phase=watching s=167.8398 light=green
+score t_us=981818111 n=865 fan=id_00 phase=watching s=154.5703 light=green
+# pc_s=959.4 fault start
+# pc_s=959.4 sent: fan speed 85
+ack cmd="fan speed 85" result=ok t_rx_us=982239187 t_set_us=982239244 t_pin_us=-1 pin=-1 duty=85 light=green speed=85 want_on=1 kick=0 watch=id_00 phase=watching
+score t_us=982841524 n=866 fan=id_00 phase=watching s=177.5098 light=green
+score t_us=983866193 n=867 fan=id_00 phase=watching s=263.9393 light=green
+score t_us=984889866 n=868 fan=id_00 phase=watching s=318.3138 light=yellow
+light t_us=984889866 light=yellow trip=none reset=0
+t=985000 ms alive build=7670489 light=yellow fan duty=85 watch=id_00 phase=watching
+score t_us=985914033 n=869 fan=id_00 phase=watching s=295.8419 light=yellow
+score t_us=986937742 n=870 fan=id_00 phase=idle s=286.3603 light=red
+trip t_us=986937742 reason=score fan=id_00 n=870 s=286.3603
+light t_us=986937742 light=red trip=score reset=0
+fan update t_set_us=986946680 t_pin_us=986946707 pin=0 duty=0 light=red kick=0 trip=score
+# pc_s=964.1 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=986950807 t_set_us=986950847 t_pin_us=986950849 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=870 calib=584/584 restarts=0 say_dropped=7
+limits t_us=986950807 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=964.1 trial 9 of 10
+# pc_s=964.1 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=986962717 t_set_us=986962739 t_pin_us=986962742 pin=0 duty=0 light=red speed=85 want_on=1 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=870 calib=584/584 restarts=0 say_dropped=7
+limits t_us=986962717 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0
+# pc_s=964.2 sent: fan off
+ack cmd="fan off" result=ok t_rx_us=986974423 t_set_us=986974444 t_pin_us=986974447 pin=0 duty=0 light=red speed=85 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=964.2 sent: fan speed 100
+ack cmd="fan speed 100" result=ok t_rx_us=986976817 t_set_us=986976842 t_pin_us=986976845 pin=0 duty=0 light=red speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=964.2 asked: press the button to clear red
+t=990000 ms alive build=7670489 light=red fan duty=0 watch=id_00 phase=idle
+light t_us=990264365 light=green trip=none reset=1
+# pc_s=967.5 sent: fan on
+ack cmd="fan on" result=ok t_rx_us=990266524 t_set_us=990266542 t_pin_us=990266585 pin=1 duty=100 light=green speed=100 want_on=1 kick=0 watch=id_00 phase=holdoff
+t=995000 ms alive build=7670489 light=green fan duty=100 watch=id_00 phase=holdoff
+score t_us=997346532 n=871 fan=id_00 phase=watching s=20852.4590 light=green
+score t_us=998371165 n=872 fan=id_00 phase=watching s=9800.0234 light=yellow
+light t_us=998371165 light=yellow trip=none reset=0
+# pc_s=976.6 sent: fan off
+core t_us=999394951 n=873 fan=id_00 phase=idle s=1527.5614 light=red
+trip t_us=999394951 reason=score fan=id_00 n=873 s=1527.5614
+light t_us=999394951 light=red trip=score reset=0
+fan update t_set_us=999403885 t_pin_us=999403913 pin=0 duty=0 light=red kick=0 trip=score
+ack cmd="fan off" result=ok t_rx_us=999405841 t_set_us=999405881 t_pin_us=999405884 pin=0 duty=0 light=red speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=976.6 sent: fan speed 100
+ack cmd="fan speed 100" result=ok t_rx_us=999413355 t_set_us=999413387 t_pin_us=999413390 pin=0 duty=0 light=red speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+# pc_s=976.6 sent: status
+build=7670489 model=h3_gmm, trained on d1+d2, seed 0; vectors from d1/normal_id_00_00000000.wav, d1/normal_id_01_00000000.wav, d1/normal_id_02_00000000.wav
+ack cmd="status" result=ok t_rx_us=999417649 t_set_us=999417670 t_pin_us=999417673 pin=0 duty=0 light=red speed=100 want_on=0 kick=0 watch=id_00 phase=idle
+detector watch=id_00 phase=idle light=red trip=score windows=873 calib=584/584 restarts=0 say_dropped=7
+limits t_us=999417649 fan=id_00 n=584 center=163.1582 sigma=38.6875 warn=240.5332 control=279.2207
+rec streaming=0 gain=0 frames_sent=0 frames_dropped=0 overruns=0 frames_clipped=0

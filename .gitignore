@@ -25,3 +25,8 @@ firmware/model/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Raw bench footage stays local; edited clips are hosted on the project page
+*.mov
+*.MOV
+*.mp4

@@ -385,3 +385,26 @@ def test_the_report_never_writes_over_a_capture(tmp_path):
     with pytest.raises(SystemExit, match="is one of the captures"):
         jidoka.main([*args, "--out", str(capture)])
     assert capture.read_text(encoding="utf-8") == before
+
+
+def test_the_committed_demo_table_is_what_the_report_makes_from_the_filmed_captures(
+    tmp_path, monkeypatch
+):
+    """The filmed dashboard runs are kept out of the log; their table says so."""
+    monkeypatch.chdir(ROOT)
+    out = tmp_path / "demo.md"
+    jidoka.main(["report", "--demo", "--config", "configs/h6_jidoka.yaml", "--seed", "0",
+                 "results/h6_jidoka_video_id00_1.txt", "results/h6_jidoka_video_id01_1.txt",
+                 "--out", str(out)])  # fmt: skip
+    text = out.read_text(encoding="utf-8")
+    assert "not logged in `results/results_log.csv`" in text
+    assert text == (ROOT / "results" / "h7_demo_dashboard.md").read_text(encoding="utf-8")
+
+
+def test_a_demo_report_refuses_to_log(tmp_path, monkeypatch):
+    monkeypatch.chdir(ROOT)
+    args = ["report", "--demo", "--log", "--config", "configs/h6_jidoka.yaml",
+            "results/h6_jidoka_video_id01_1.txt", "--out", str(tmp_path / "x.md")]  # fmt: skip
+    with pytest.raises(SystemExit):
+        jidoka.main(args)
+    assert not (tmp_path / "x.md").exists()
